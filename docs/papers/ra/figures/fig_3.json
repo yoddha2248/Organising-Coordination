@@ -1,0 +1,37 @@
+{
+ "figure": 3,
+ "title": "The threshold is announced before it arrives",
+ "caption": "Variance of team output and its decorrelation time, as multiples of their uncoupled values, against K/K_c (20 fresh seeds, G2eF). At K 0.93 (0.79 K_c, dashed) they are already 2.15× and 2.33× baseline; both peak just below the threshold (solid) and fall above it.",
+ "numbers": {
+  "chi_early": {
+   "value": 2.148026746310095,
+   "source": "results/gates/G2eF.json",
+   "path": [
+    "checks",
+    "chi",
+    "early_ratio"
+   ],
+   "fmt": "{:.2f}"
+  },
+  "tau_early": {
+   "value": 2.325490940117304,
+   "source": "results/gates/G2eF.json",
+   "path": [
+    "checks",
+    "tau",
+    "early_ratio"
+   ],
+   "fmt": "{:.2f}"
+  },
+  "early_K": {
+   "value": 0.93,
+   "source": "results/gates/G2eF.json",
+   "path": [
+    "checks",
+    "chi",
+    "early_K"
+   ],
+   "fmt": "{:.2f}"
+  }
+ }
+}

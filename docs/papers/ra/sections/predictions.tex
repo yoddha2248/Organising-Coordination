@@ -1,0 +1,22 @@
+\section{Predictions for agent teams}\label{sec:predictions}
+
+The results above are laws of minimal models. Whether they carry over to organisations of language-model agents is an empirical question, and we have tried to make it one that can be lost. Two commitments make that possible.
+
+\paragraph{A sealed direction table.} Before collecting any data from language-model teams, we derived from the discrete-worker models the direction in which each measure should move between pairs of conditions an agent-team benchmark would use: channel settings, coordinator types, grain of work and topology. Of $\npredPairs$ condition pairs considered, $\npredN$ had a direction that was robust across team sizes and cycle lengths and were sealed ($\npredChan$ for channels, $\npredCentre$ for coordinators); $\npredInf$ of them are informative beyond a naive ranking by channel quality alone. The table was sealed with its digest in the project log before any agent run, and a gate checks that no agent-team result exists from before the seal (BX8, passed). Agent experiments will be graded against this table, and the test that the models add information beyond the channel ranking is itself sealed in advance.
+
+\paragraph{Nine commitments.} Table~\ref{tab:predictions} lists the claims of Sections 3--7 as predictions for agent teams, each with the evidence it rests on here and the agent-team test that will grade it. The agent-team criteria are drafts, to be sealed before their data, as every criterion in this paper was. Two of the nine have no test yet; we name them so that the gap is visible.
+
+\begin{table}[t]\centering\small
+\caption{Predictions for organisations of language-model agents.}\label{tab:predictions}
+\begin{tabular}{@{}p{0.43\linewidth}p{0.2\linewidth}p{0.29\linewidth}@{}}\toprule
+Prediction & Evidence here & Agent-team test \\\midrule
+1. Mosaics cross the threshold later than copies of matched average competence & G2 & none yet; to add before agent data \\
+2. Peer messaging erodes a division of labour; a coordinator keeps it at similar output & G4 family, Z2 & TB3 \\
+3. A coordinated mosaic keeps its breadth while paying less of difference's coordination price & cost side only (G2, P3.2) & TB6 (breadth); cost side TB1, TB3 \\
+4. Message latency costs output in proportion to how fast the task state changes & BX6b; BX.4 & TB1; direction table (channels) \\
+5. Degrading message content costs less than delaying it; frequent coarse reports beat rare precise ones down to a floor & BX9a, BF1, BF5 & direction table (channels) \\
+6. Without a designated coordinator a shared board beats private updates of equal age; with one, coordinator latency dominates & BF2 & none yet; to add before agent data \\
+7. A reactive coordinator is worse than none after a change of task; a pace-tracking one beats both & BX7b; direction table & TB2 \\
+8. Agreement across handoff edges predicts clean handoffs; global agreement does not & BX7c & G6 measures (TB5) \\
+9. Variance and decorrelation rise before output per member does & G2eF & TB7 \\\bottomrule
+\end{tabular}\end{table}

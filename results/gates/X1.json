@@ -1,0 +1,9 @@
+{
+ "gate": "X1",
+ "pass": true,
+ "hub_max_dr": 0.0020690357868903275,
+ "vim_max_dr": 7.038813976123492e-14,
+ "commit": "c42cae7",
+ "protocol": "docs/studies/centre/PREREG_CE1.md (S15)",
+ "summary": "hub member vs physical hub max |\u0394r| 2.07e-03; Vimar\u015ba member vs T3b 7.0e-14"
+}

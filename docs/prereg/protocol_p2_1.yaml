@@ -1,0 +1,8 @@
+# P2.1 parameters, sealed as S11 (D36) with PREREG_P2_1.md. Thresholds for G2: S1 (min_spread_values 5, monotonic increasing).
+substrate: {beta: 1.0, freq_sampling: random, dt: 0.01, run_tu: 1000, window: [500, 1000]}
+part1: {sigma: [0.1, 0.25, 0.5, 0.75, 1.0, 1.5], K_over_sigma: [0, 1, 1.5, 2, 2.25, 2.5, 2.75, 3, 4, 6], N: [16, 32, 64, 128, 256], seeds: [100, 109], record_tu: 1.0}
+part2: {sigma: 0.5, N: 256, seeds: [200, 219], K: [0, 0.25, 0.5, 0.75, 1.0, 1.1, 1.2, 1.3, 1.4, 1.5, 1.75, 2.0, 3.0], record_tu: 0.1}
+bootstrap: {draws: 2000, level: 0.95}
+G2: {alpha_cross: 0.5, rule: "K_c point estimates strictly increase across all sigma"}
+G2c: {sigma: 0.5, costs: [0.02, 0.1], robust: 0.90}
+G2e: {peak_window: [0.8, 1.25], early_at: 0.8, early_factor: 2.0, rise_tolerance: 0.10}

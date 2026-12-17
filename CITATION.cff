@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use MCT, please cite it as below."
+title: "Mosaic Coherence Testbed (MCT)"
+authors:
+  - family-names: Hagan
+    given-names: Ajay
+    affiliation: Spanda Research
+version: "0.2"
+date-released: TBD
+license: [Apache-2.0, CC-BY-4.0]
+repository-code: TBD

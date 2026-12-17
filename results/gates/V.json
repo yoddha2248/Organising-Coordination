@@ -1,0 +1,9 @@
+{
+ "gate": "V",
+ "pass": false,
+ "resolved_frac": 0.8720779220779221,
+ "cells": 154,
+ "commit": "ce6785e",
+ "protocol": "docs/studies/mosaic/PREREG_DM1.md (S18)",
+ "summary": "recovery resolved in 0.872 of 1540 seeds over 154 structured cells"
+}

@@ -1,0 +1,18 @@
+\section{Introduction}\label{sec:intro}
+
+A recent account of the economics of artificial intelligence splits what an organisation produces into a level, set by competence, and a scale factor, set by coordination \citep{imas2026economics,imas2026organizing}. Below a threshold of coordination, adding members eventually lowers output per member and firms stop at a preferred size, the Coasean ceiling \citep{coase1937nature}; above it, which the authors call \emph{supercooperative}, each member makes the others more productive and a deep market can end up served by very few firms. Whether artificial agents cross the threshold is left as an empirical question.
+
+The same account poses a dilemma. Human abilities are jagged in different ways from person to person, so a well-sorted team, a \emph{mosaic}, covers ground no member can; artificial agents are jagged in similar ways, so copies of one model add capacity but not breadth, while coordinating almost for free. Copies are narrow and cheap to coordinate; a mosaic is broad and costly to coordinate. The figure who bridges the two, the coordinator, enters the economic model in reduced form, as a member who raises the team's average coordination; the economics of hierarchy that models coordination in more detail treats it as the processing and communication of knowledge \citep{radner1993organization,bolton1994firm,garicano2000hierarchies}. Separately, the frictions the account lists (attention, incentives and handoffs that compress context into lossy summaries) are losses of content; the time at which information is used does not appear.
+
+This paper studies coordination where it can be controlled and measured: teams of minimal agents that keep their own pace and adjust towards what they see of the others, and discrete workers that can only hurry or wait (Fig.~\ref{fig:1}). In these systems the coordination capability of the economic account has a direct counterpart, the exponent of output per member against team size, and the coordinator is a dynamical object with a pace, a memory and gains. Every claim below was tested against criteria sealed before its data; of the $\ngatesN$ sealed tests in scope, the $\nfailN$ that failed are reported beside the claims they bear on.
+
+\paragraph{Contributions.}
+\begin{enumerate}
+\item The supercooperative threshold is a measurable phase transition with hysteresis, announced in advance by rising variance and slowing (Section~\ref{sec:threshold}).
+\item Difference costs coordination more than proportionally, so copies cross first; a bounded best team size appears under a per-link cost but is robust only when links are cheap (Section~\ref{sec:difference}).
+\item Peer coupling scales a team only by merging its members into one block; a rhythm-tracking coordinator lets sub-teams of different tempos lock while keeping their identities, nests, contains shocks and keeps held differences (Section~\ref{sec:mosaic}).
+\item A coordinator needs a memory of the rhythm; its gains can be set from a closed-form condition that held in nearly all conditions tested, and where it cannot learn, obedience becomes a cost in pace (Section~\ref{sec:coordinator}).
+\item Errors of time, not errors of value, break coordination: cost grows with tempo times information age; a shared late board protects emergent order but not a coordinated team; and at an equal information budget frequent coarse reports beat rare precise ones down to a floor of resolution (Section~\ref{sec:clock}).
+\item Predictions for teams of language-model agents, with a direction table sealed before any agent data (Section~\ref{sec:predictions}).
+\end{enumerate}
+A companion essay states the argument without the evidence; this paper is the evidence.

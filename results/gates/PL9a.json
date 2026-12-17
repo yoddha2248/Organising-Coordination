@@ -1,0 +1,26 @@
+{
+ "gate": "PL9a",
+ "pass": false,
+ "rows": [
+  {
+   "K": 1.0,
+   "cost": 0.02,
+   "phase": "bounded",
+   "robust_frac": 0.9215,
+   "best_N": 32,
+   "ok": true
+  },
+  {
+   "K": 1.125,
+   "cost": 0.1,
+   "phase": "bounded",
+   "robust_frac": 0.614,
+   "best_N": 32,
+   "ok": false
+  }
+ ],
+ "commit": "22a8e0a",
+ "protocol": "docs/studies/ra/PREREG_PL9.md (S27)",
+ "K_c_own": 1.2276435363444909,
+ "summary": "K 1.0, cost 0.02: bounded (robust 0.92, best N 32); K 1.125, cost 0.1: bounded (robust 0.61, best N 32)"
+}

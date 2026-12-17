@@ -1,0 +1,9 @@
+{
+ "gate": "Y6",
+ "pass": true,
+ "ruptured": 76,
+ "returned": 5,
+ "commit": "700edfd",
+ "protocol": "docs/studies/centre/PREREG_CE2.md (S16)",
+ "summary": "frictionless arms: 76 ruptured seeds, 5 returned; walls HB0 10, SR0 40"
+}

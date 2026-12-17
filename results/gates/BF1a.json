@@ -1,0 +1,40 @@
+{
+ "gate": "BF1a",
+ "pass": true,
+ "ideal_locked": 18,
+ "rows": [
+  {
+   "kind": "quantize",
+   "level": 8,
+   "locked": 19,
+   "oci_ci": [
+    0.23570290900260044,
+    0.33990488880713976
+   ],
+   "ok": true
+  },
+  {
+   "kind": "noise",
+   "level": 0.6,
+   "locked": 18,
+   "oci_ci": [
+    0.23519794426361162,
+    0.3379465340709867
+   ],
+   "ok": true
+  },
+  {
+   "kind": "bias",
+   "level": 0.6,
+   "locked": 19,
+   "oci_ci": [
+    0.23047752743329403,
+    0.3343780419441221
+   ],
+   "ok": true
+  }
+ ],
+ "summary": "ideal locked 18/20; quantize 8: locked 19, OCI CI lower 0.236 (ok); noise 0.6: locked 18, OCI CI lower 0.235 (ok); bias 0.6: locked 19, OCI CI lower 0.230 (ok)",
+ "commit": "22a8e0a",
+ "protocol": "docs/studies/ra/PREREG_BF.md (S28)"
+}

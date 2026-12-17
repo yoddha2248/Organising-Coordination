@@ -1,0 +1,38 @@
+# CE1 parameters, sealed as S15 (D47) with PREREG_CE1.md.
+substrate: {K: 3.0, m: 4, sigma: 0.5, delta: 0.1, beta: 1.0, dt: 0.01, run_tu: 1000, record_tu: 0.25, lock_window: [700, 1000]}
+seeds: [700, 709]
+regimes:
+  stationary: {n: 128, lam: 0.3, tempo: 1.0, schedule: none}
+  fast:       {n: 128, lam: 0.3, tempo: 3.0, schedule: none}
+  weak:       {n: 128, lam: 0.1, tempo: 1.0, schedule: none}
+  small:      {n: 64,  lam: 0.3, tempo: 1.0, schedule: none}
+  step:       {n: 128, lam: 0.3, tempo: 1.0, schedule: {kind: step, at: 500, size: 1.0}}
+  ramp:       {n: 128, lam: 0.3, tempo: 1.0, schedule: {kind: ramp, from: 500, to: 900, size: 1.0}}
+arms:            # members of src/mct/centre.py; G = lam K (N-1)/2 (the hub's summed gain)
+  H:   {sensing: torque,  obs_tu: null, K_P: 0.0,  K_I: 1.0,  leak: 1.0}
+  H10: {sensing: torque,  obs_tu: null, K_P: 0.0,  K_I: 0.1,  leak: 0.1}
+  H0:  {sensing: torque,  obs_tu: null, K_P: 0.0,  K_I: 1.0,  leak: 0.0}
+  HP:  {sensing: torque,  obs_tu: null, K_P: 0.02, K_I: 1.0,  leak: 0.0}
+  HO:  {sensing: observe, obs_tu: null, K_P: 0.0,  K_I: G,    leak: 1.0}
+  VC:  {sensing: observe, obs_tu: null, K_P: 0.04, K_I: 0.02, leak: 0.0}
+  V:   {sensing: observe, obs_tu: 0.5,  K_P: 0.02, K_I: 0.01, leak: 0.0}
+  V10: {sensing: observe, obs_tu: 0.5,  K_P: 0.2,  K_I: 0.1,  leak: 0.0}
+  VL:  {sensing: observe, obs_tu: 0.5,  K_P: 0.02, K_I: 0.01, leak: 1.0}
+  P:   {sensing: observe, obs_tu: 0.5,  K_P: 0.02, K_I: 0.0,  leak: 0.0}
+effective_integral_gain_per_tu:   # on r*sin(error); used by X3 and X5
+  H: G
+  H10: 0.1 G
+  H0: G
+  HP: G
+  HO: G
+  VC: 0.02
+  V: 0.02
+  V10: 0.2
+  VL: 0.02
+locked: {freq_tol: 0.01, plv_min: 0.9, lock_seeds: 8, nolock_seeds: 2}
+bootstrap: {draws: 2000, level: 0.95}
+X1: {hub_dt: 0.002, hub_tu: 20, hub_seeds: [700, 702], hub_tol: 0.02, vim_tu: 30, vim_tol: 1.0e-9}
+X3: {leaky_arms: [H, H10, HO, VL], reference_arm: HP, match_seeds: 2, min_frac: 0.9}
+X4: {leaky: [H, H10], carriers: [V, VC, HP], ringing: H0}
+X5: {arms: [H, H10, HP, HO, VC, V, V10], rho_min: 0.7}
+X6: {tol: 0.05, memory_arms: [H, H10, HP, HO, VC, V, V10]}

@@ -1,0 +1,16 @@
+{
+ "gate": "Y2",
+ "pass": true,
+ "walls": {
+  "HB": 20,
+  "HB0": 10,
+  "SR25": 30,
+  "SR": 50,
+  "SR100": 60,
+  "SR0": 40,
+  "SR10": 50
+ },
+ "commit": "700edfd",
+ "protocol": "docs/studies/centre/PREREG_CE2.md (S16)",
+ "summary": "walls: HB 20, HB0 10, SR25 30, SR 50, SR100 60, SR0 40, SR10 50"
+}

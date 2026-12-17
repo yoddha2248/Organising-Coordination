@@ -1,0 +1,23 @@
+{
+ "figure": 8,
+ "title": "The coded coordinator's wall and throttle",
+ "caption": "Left: slip between a coded coordinator and its discrete workers against the closed-form margin m (cells with Δ ≥ 0.05). Below m = 1 (shaded) the coordinator cannot hold the team; above m = 2 it holds. The inequality called 0.975 of 1195 classified conditions (BX10a). Right: where it holds, the team's pace follows Ω − KΔ/(K + G) (BX10b), so the more obedient the workers, the more pace is lost to what the coordinator has not learned.",
+ "numbers": {
+  "bx10a_frac": {
+   "value": 0.9748953974895398,
+   "source": "results/gates/BX10a.json",
+   "path": [
+    "frac"
+   ],
+   "fmt": "{:.3f}"
+  },
+  "bx10a_n": {
+   "value": 1195,
+   "source": "results/gates/BX10a.json",
+   "path": [
+    "n"
+   ],
+   "fmt": "{:d}"
+  }
+ }
+}

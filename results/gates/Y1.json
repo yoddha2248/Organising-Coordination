@@ -1,0 +1,56 @@
+{
+ "gate": "Y1",
+ "pass": true,
+ "rows": [
+  {
+   "target": 10,
+   "diff": -0.04386744188937782,
+   "ci": [
+    -0.05089147590675216,
+    -0.037557907368567456
+   ],
+   "ok": true
+  },
+  {
+   "target": 20,
+   "diff": -0.09815684704965305,
+   "ci": [
+    -0.11560411004582263,
+    -0.08343552293050177
+   ],
+   "ok": true
+  }
+ ],
+ "shares": {
+  "SR25": {
+   "targets": [
+    10,
+    20
+   ],
+   "measured": 0.7039695833975559,
+   "predicted": 0.7398731541477503,
+   "ok": true
+  },
+  "SR": {
+   "targets": [
+    10,
+    20
+   ],
+   "measured": 0.5755999085713384,
+   "predicted": 0.587201571916704,
+   "ok": true
+  },
+  "SR100": {
+   "targets": [
+    10,
+    20
+   ],
+   "measured": 0.4048401061621776,
+   "predicted": 0.41652446560916245,
+   "ok": true
+  }
+ },
+ "commit": "700edfd",
+ "protocol": "docs/studies/centre/PREREG_CE2.md (S16)",
+ "summary": "SR vs HB shift at held targets [(10, -0.044), (20, -0.098)]; share measured/predicted SR25: 0.70/0.74, SR: 0.58/0.59, SR100: 0.40/0.42"
+}

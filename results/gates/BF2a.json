@@ -1,0 +1,81 @@
+{
+ "gate": "BF2a",
+ "pass": true,
+ "rows": [
+  {
+   "level": 1.0,
+   "shared": 0.965625,
+   "async": 0.8431640625,
+   "diff": 0.1224609375,
+   "ci": [
+    0.109765625,
+    0.134375
+   ],
+   "ok": true
+  },
+  {
+   "level": 2.0,
+   "shared": 0.93984375,
+   "async": 0.5244140625,
+   "diff": 0.4154296875,
+   "ci": [
+    0.4046875,
+    0.42734375
+   ],
+   "ok": true
+  }
+ ],
+ "BF2b_reported": [
+  {
+   "rule": "G4c_robust",
+   "level": 0.25,
+   "shared": 0.85,
+   "async": 0.85,
+   "shared_minus_async": 0.0,
+   "as_predicted": true
+  },
+  {
+   "rule": "G4c_robust",
+   "level": 0.5,
+   "shared": 0.3,
+   "async": 0.4,
+   "shared_minus_async": -0.10000000000000003,
+   "as_predicted": true
+  },
+  {
+   "rule": "X3",
+   "level": 0.25,
+   "shared": 1.0,
+   "async": 1.0,
+   "shared_minus_async": 0.0,
+   "as_predicted": true
+  },
+  {
+   "rule": "X3",
+   "level": 0.5,
+   "shared": 0.75,
+   "async": 0.85,
+   "shared_minus_async": -0.09999999999999998,
+   "as_predicted": true
+  },
+  {
+   "rule": "Z1",
+   "level": 0.25,
+   "shared": 1.0,
+   "async": 1.0,
+   "shared_minus_async": 0.0,
+   "as_predicted": true
+  },
+  {
+   "rule": "Z1",
+   "level": 0.5,
+   "shared": 0.75,
+   "async": 0.85,
+   "shared_minus_async": -0.09999999999999998,
+   "as_predicted": true
+  }
+ ],
+ "summary": "emergent centre: \u0394 1.0: shared 0.97 vs async 0.84, diff +0.12 CI [+0.11, +0.13]; \u0394 2.0: shared 0.94 vs async 0.52, diff +0.42 CI [+0.40, +0.43]. BF2b (reported): shared no better than async in 6/6 embodied cells",
+ "commit": "22a8e0a",
+ "protocol": "docs/studies/ra/PREREG_BF.md (S28)"
+}

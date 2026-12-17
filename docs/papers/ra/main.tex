@@ -1,0 +1,60 @@
+% Organising coordination (release RA). Design: docs/papers/RA_DESIGN.md (D100, D101). Formal text is [E] only;
+% Section 8 is the marked interpretation. Every number is produced by a script in the release.
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+% OT1 (Computer Modern Type 1): T1 needs lmodern or cm-super for vector fonts, absent here
+\usepackage{amsmath,amssymb,graphicx,booktabs,longtable,caption,hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\input{figures.tex}
+\input{numbers.tex}
+\newcommand{\releaseDOI}{DOI minted on release} % RELEASE-BLOCKER: replace with the Zenodo DOI and repository URL at release
+
+\title{Organising coordination: thresholds, coordinators and the clock\\ in minimal agent teams}
+\author{Ajay Hagan\\ Spanda Research}
+\date{Working paper, version 0.2}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract.tex}
+\end{abstract}
+
+\input{sections/intro.tex}
+\figureA
+
+\input{sections/methods.tex}
+
+\input{sections/threshold.tex}
+\figureB
+\figureC
+
+\input{sections/difference.tex}
+\figureD
+
+\input{sections/mosaic.tex}
+\figureE
+\figureF
+\figureG
+
+\input{sections/coordinator.tex}
+\figureH
+
+\input{sections/clock.tex}
+\figureI
+\figureJ
+\figureK
+
+\input{sections/discussion.tex}
+
+\input{sections/predictions.tex}
+
+\input{sections/limitations.tex}
+
+\input{sections/declarations.tex}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\appendix
+\input{sections/appendix.tex}
+\end{document}

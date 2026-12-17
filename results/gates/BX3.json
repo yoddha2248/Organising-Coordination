@@ -1,0 +1,219 @@
+{
+ "gate": "BX3",
+ "pass": false,
+ "by_condition": {
+  "base": {
+   "M1": {
+    "pass": true,
+    "rows": [
+     {
+      "D": 0.05,
+      "swing_held": 1.2311861868660867,
+      "frozen_held": 0.6007029609435415,
+      "ok": true
+     },
+     {
+      "D": 0.15,
+      "swing_held": 1.2301490615204922,
+      "frozen_held": 0.5250327004738523,
+      "ok": true
+     },
+     {
+      "D": 0.3,
+      "swing_held": 1.2162900382424406,
+      "frozen_held": 0.5620551428515612,
+      "ok": true
+     }
+    ]
+   },
+   "M4": {
+    "pass": true,
+    "rows": [
+     {
+      "D": 0.0,
+      "two_part": 0.8484375,
+      "centroid": 0.112890625,
+      "ok": true
+     },
+     {
+      "D": 0.05,
+      "two_part": 0.82109375,
+      "centroid": 0.007421875,
+      "ok": true
+     }
+    ]
+   }
+  },
+  "size": {
+   "M1": {
+    "pass": true,
+    "rows": [
+     {
+      "D": 0.05,
+      "swing_held": 1.2315758689224041,
+      "frozen_held": 0.6228488473519438,
+      "ok": true
+     },
+     {
+      "D": 0.15,
+      "swing_held": 1.2316999465985279,
+      "frozen_held": 0.5384870493870875,
+      "ok": true
+     },
+     {
+      "D": 0.3,
+      "swing_held": 1.2284220399289247,
+      "frozen_held": 0.5700055287900773,
+      "ok": true
+     }
+    ]
+   },
+   "M4": {
+    "pass": true,
+    "rows": [
+     {
+      "D": 0.0,
+      "two_part": 0.84189453125,
+      "centroid": 0.02060546875,
+      "ok": true
+     },
+     {
+      "D": 0.05,
+      "two_part": 0.8125,
+      "centroid": 0.01103515625,
+      "ok": true
+     }
+    ]
+   }
+  },
+  "sparse": {
+   "M1": {
+    "pass": true,
+    "rows": [
+     {
+      "D": 0.05,
+      "swing_held": 1.205476861830516,
+      "frozen_held": 0.6904531154093594,
+      "ok": true
+     },
+     {
+      "D": 0.15,
+      "swing_held": 1.1147055899117526,
+      "frozen_held": 0.5843422249510383,
+      "ok": true
+     },
+     {
+      "D": 0.3,
+      "swing_held": 0.9578735355620779,
+      "frozen_held": 0.5296063835666173,
+      "ok": true
+     }
+    ]
+   },
+   "M4": {
+    "pass": true,
+    "rows": [
+     {
+      "D": 0.0,
+      "two_part": 0.8484375,
+      "centroid": 0.011328125,
+      "ok": true
+     },
+     {
+      "D": 0.05,
+      "two_part": 0.82109375,
+      "centroid": 0.012890625,
+      "ok": true
+     }
+    ]
+   }
+  },
+  "first_order": {
+   "M1": {
+    "pass": true,
+    "rows": [
+     {
+      "D": 0.05,
+      "swing_held": 1.2324054027062514,
+      "frozen_held": 0.5362742276376221,
+      "ok": true
+     },
+     {
+      "D": 0.15,
+      "swing_held": 1.2305703884542445,
+      "frozen_held": 0.5034334023898759,
+      "ok": true
+     },
+     {
+      "D": 0.3,
+      "swing_held": 1.1570668859934037,
+      "frozen_held": 0.4774875549152474,
+      "ok": true
+     }
+    ]
+   },
+   "M4": {
+    "pass": false,
+    "rows": [
+     {
+      "D": 0.0,
+      "two_part": 0.8859375,
+      "centroid": 0.4125,
+      "ok": false
+     },
+     {
+      "D": 0.05,
+      "two_part": 0.825390625,
+      "centroid": 0.2875,
+      "ok": true
+     }
+    ]
+   }
+  },
+  "combined": {
+   "M1": {
+    "pass": true,
+    "rows": [
+     {
+      "D": 0.05,
+      "swing_held": 1.2162852142929985,
+      "frozen_held": 0.5973041329972361,
+      "ok": true
+     },
+     {
+      "D": 0.15,
+      "swing_held": 1.219926806397724,
+      "frozen_held": 0.54645842626021,
+      "ok": true
+     },
+     {
+      "D": 0.3,
+      "swing_held": 1.0590908742910368,
+      "frozen_held": 0.5006656252718532,
+      "ok": true
+     }
+    ]
+   },
+   "M4": {
+    "pass": true,
+    "rows": [
+     {
+      "D": 0.0,
+      "two_part": 0.8822265625,
+      "centroid": 0.06162109375,
+      "ok": true
+     },
+     {
+      "D": 0.05,
+      "two_part": 0.8181640625,
+      "centroid": 0.03359375,
+      "ok": true
+     }
+    ]
+   }
+  }
+ },
+ "commit": "75ca745",
+ "protocol": "docs/studies/bridge/PREREG_BX1.md (S25)",
+ "summary": "base: M1 pass, M4 pass; size: M1 pass, M4 pass; sparse: M1 pass, M4 pass; first_order: M1 pass, M4 FAIL; combined: M1 pass, M4 pass"
+}

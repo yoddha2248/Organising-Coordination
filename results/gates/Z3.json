@@ -1,0 +1,111 @@
+{
+ "gate": "Z3",
+ "pass": true,
+ "precision": [
+  {
+   "kappa": 2.0,
+   "roles": "aligned",
+   "n_pairs": 10,
+   "median_err": 0.0010085683953658109,
+   "ok": true
+  },
+  {
+   "kappa": 2.0,
+   "roles": "reversed",
+   "n_pairs": 10,
+   "median_err": 0.0021143526594179785,
+   "ok": true
+  },
+  {
+   "kappa": 4.0,
+   "roles": "aligned",
+   "n_pairs": 10,
+   "median_err": 0.001101865882383396,
+   "ok": true
+  },
+  {
+   "kappa": 4.0,
+   "roles": "reversed",
+   "n_pairs": 10,
+   "median_err": 0.00029549254638835953,
+   "ok": true
+  }
+ ],
+ "output": [
+  {
+   "kappa": 1.0,
+   "roles": "none",
+   "yc_ratio": 1.0,
+   "ok": true
+  },
+  {
+   "kappa": 1.0,
+   "roles": "aligned",
+   "yc_ratio": 1.0030809821852023,
+   "ok": true
+  },
+  {
+   "kappa": 1.0,
+   "roles": "reversed",
+   "yc_ratio": 1.0129847929225566,
+   "ok": true
+  },
+  {
+   "kappa": 1.0,
+   "roles": "quarter",
+   "yc_ratio": 1.0100845503580338,
+   "ok": true
+  },
+  {
+   "kappa": 2.0,
+   "roles": "none",
+   "yc_ratio": 1.0,
+   "ok": true
+  },
+  {
+   "kappa": 2.0,
+   "roles": "aligned",
+   "yc_ratio": 1.0033560211695771,
+   "ok": true
+  },
+  {
+   "kappa": 2.0,
+   "roles": "reversed",
+   "yc_ratio": 0.9990396061695663,
+   "ok": true
+  },
+  {
+   "kappa": 2.0,
+   "roles": "quarter",
+   "yc_ratio": 1.0071563510798882,
+   "ok": true
+  },
+  {
+   "kappa": 4.0,
+   "roles": "none",
+   "yc_ratio": 1.0,
+   "ok": true
+  },
+  {
+   "kappa": 4.0,
+   "roles": "aligned",
+   "yc_ratio": 1.0008267615378397,
+   "ok": true
+  },
+  {
+   "kappa": 4.0,
+   "roles": "reversed",
+   "yc_ratio": 0.9981917684873496,
+   "ok": true
+  },
+  {
+   "kappa": 4.0,
+   "roles": "quarter",
+   "yc_ratio": 0.9999074008863132,
+   "ok": true
+  }
+ ],
+ "commit": "86723cd",
+ "protocol": "docs/studies/centre/PREREG_CE3.md (S17)",
+ "summary": "precision: \u03ba 2.0 aligned: median err 0.001 (10 seed pairs), \u03ba 2.0 reversed: median err 0.002 (10 seed pairs), \u03ba 4.0 aligned: median err 0.001 (10 seed pairs), \u03ba 4.0 reversed: median err 0.0 (10 seed pairs); y_c ratios: \u03ba 1.0 none 1.000, \u03ba 1.0 aligned 1.003, \u03ba 1.0 reversed 1.013, \u03ba 1.0 quarter 1.010, \u03ba 2.0 none 1.000, \u03ba 2.0 aligned 1.003, \u03ba 2.0 reversed 0.999, \u03ba 2.0 quarter 1.007, \u03ba 4.0 none 1.000, \u03ba 4.0 aligned 1.001, \u03ba 4.0 reversed 0.998, \u03ba 4.0 quarter 1.000"
+}

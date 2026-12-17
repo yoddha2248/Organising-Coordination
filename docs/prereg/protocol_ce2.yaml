@@ -1,0 +1,32 @@
+# CE2 parameters (and CE1 follow-ups X4F, X6F), sealed as S16 (D50) with PREREG_CE2.md.
+substrate: {n: 128, lam: 0.3, K: 3.0, m: 4, sigma: 0.5, delta: 0.1, beta: 1.0, dt: 0.01, tempo: 1.0, record_tu: 0.25}
+seeds: [800, 809]
+body: {M: 1.0, beta_c: 1.0}
+agenda: {targets: [0, 10, 20, 30, 40, 50, 60, 80], off: 300, ramp_end: 500, hold_end: 800, ease_end: 900, run_tu: 1200,
+         hold_window: [600, 800], start_window: [200, 300], end_window: [1100, 1200], slip_window: [1000, 1200]}
+arms:            # gamma in units of G = lam K (n-1)/2
+  HB:    {member: inert, gamma: 0.0}
+  HB0:   {member: inert, gamma: 0.0, beta_c: 0.0}
+  S0:    {member: inert, gamma: 0.5}
+  SP:    {member: phase_only, gamma: 0.5}
+  SR25:  {member: rhythm, gamma: 0.25}
+  SR:    {member: rhythm, gamma: 0.5}
+  SR100: {member: rhythm, gamma: 1.0}
+  SR0:   {member: rhythm, gamma: 0.5, beta_c: 0.0}
+  SR10:  {member: rhythm10, gamma: 0.5}
+  V10:   {member: rhythm10, body: none}
+members: {inert: {K_P: 0.0, K_I: 0.0}, phase_only: {K_P: 0.02, K_I: 0.0}, rhythm: {K_P: 0.02, K_I: 0.01}, rhythm10: {K_P: 0.2, K_I: 0.1}}
+blocks:
+  A_agenda: {arms: [HB, HB0, SR25, SR, SR100, SR0, SR10]}
+  B_rest_frame: {arms: [HB, S0, SP, SR, SR10], run_tu: 1000, window: [700, 1000]}
+  C_misperception: {arms: [SR, SR10, V10], bias: [0.0, 0.1, 0.3], run_tu: 1000, window: [700, 1000]}
+  D1_drag_jitter: {arms_ce1: [H, H10, HP, H0, V, VC, V10], run_tu: 1000, window: [700, 1000]}
+  D2_strain: {arms_ce1: [H, H10, V10], tempos: [1.0, 2.0, 3.0, 4.0, 5.0], run_tu: 1000, window: [700, 1000]}
+ce1_arms: docs/studies/centre/protocol_ce1.yaml
+held: {min_seeds: 8}
+bootstrap: {draws: 2000, level: 0.95}
+Y1: {gamma_arm_for_ci: SR, share_tol: 0.3}
+Y3: {min_seeds: 9, r_tol: 0.10}
+Y6: {max_return_frac: 0.10, min_ruptured: 5}
+X4F: {jitter_tol: 0.25}
+X6F: {rho_min: 0.6, near_lag: 0.02, oci_tol: 0.05}

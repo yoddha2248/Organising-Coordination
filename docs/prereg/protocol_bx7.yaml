@@ -1,0 +1,19 @@
+# BX.7 code-centre protocol (sealed with PREREG_BX7.md as S21; D82). Model: src/mct/discrete.py.
+model: {p0: 0.5, gamma: 0.05, lo: 0.05, hi: 0.95}
+seeds: [1000, 1011]
+N: 128
+L: [8, 16]
+ready_rule: "ready = round(L / 8): L 8 -> 1, L 16 -> 2"
+rounds: 6000
+step_round: 2000
+window: [4000, 6000]
+steps: [0.0, 0.1, 0.2, 0.3]
+K: [0.2, 0.3, 0.5]
+omega_c: [0.5, 0.4]
+leak: [0.0, 0.002, 0.005, 0.01, 0.02, 0.05]
+K_I: [0.001, 0.002, 0.005]
+K_P: [0.0, 0.05]
+reference: "board arm (no centre) at the same L, K, step and seeds: Omega = its team pace, R = its r (means over seeds)"
+classify: {min_delta: 0.05, impossible_below_m: 1.0, possible_above_m: 2.0}
+BX10a: {slip_impossible_min: 0.03, slip_possible_max: 0.02, min_frac: 0.9}
+BX10b: {pace_tol: 0.02, leak0_tol: 0.01}

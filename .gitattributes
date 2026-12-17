@@ -1,0 +1,3 @@
+# every file stays byte for byte on checkout (no line-ending conversion, e.g. Git for Windows' core.autocrlf), so the
+# sha256 seals and every MANIFEST.txt hash verify on every platform
+* -text

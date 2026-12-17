@@ -1,0 +1,10 @@
+# BX.1 scale and shape (sealed with PREREG_BX1.md as S25; D88). Code: scripts/bx1_lib.py (conditions and gate logic).
+seeds: [1300, 1309]
+ce3_conditions: [base, firms, size, sparse, first_order, combined]
+dm1_conditions: [base, size, sparse, first_order, combined]
+conditions_defined_in: scripts/bx1_lib.py (CE3_CONDITIONS, DM1_CONDITIONS)
+sparse_degree: 8
+roles_m8: "aligned 0.9 k/(m-1), reversed the negative, quarter 2 pi k/m"
+dm1_run_tu: 400          # structure window [200, 400] as DM1; no kick (M1, M4 do not use recovery)
+gates: {BX1: "Z1 and Z3 as sealed in CE3, in every condition", BX2: "Z4 as sealed, in every condition", BX3: "M1 (every D) and M4 as sealed in DM1, in every condition"}
+attribution: "a gate failure in a condition is attributed to that change only where the base condition passes; a base failure is reported as not replicated on new seeds"

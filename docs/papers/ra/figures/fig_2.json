@@ -1,0 +1,31 @@
+{
+ "figure": 2,
+ "title": "The coordination threshold, with hysteresis",
+ "caption": "The coordination exponent α (left; 95% bootstrap CI) is small up to K 1.0 (α 0.15 there, CI including 0) and 0.90 at K 1.5, the jump the threshold claim rests on (G1). Right: mean order parameter over 5 runs as coupling is raised and lowered; the loop near the threshold is the hysteresis. The surrogate control (G1r) failed for a design reason and is not used here (Section 3).",
+ "numbers": {
+  "alpha_K1.0": {
+   "value": 0.15270950630208768,
+   "source": "results/gates/G1.json",
+   "path": [
+    "rows",
+    {
+     "K": 1.0
+    },
+    "alpha"
+   ],
+   "fmt": "{:.2f}"
+  },
+  "alpha_K1.5": {
+   "value": 0.8979434765765909,
+   "source": "results/gates/G1.json",
+   "path": [
+    "rows",
+    {
+     "K": 1.5
+    },
+    "alpha"
+   ],
+   "fmt": "{:.2f}"
+  }
+ }
+}

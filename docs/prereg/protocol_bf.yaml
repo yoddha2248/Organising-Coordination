@@ -1,0 +1,23 @@
+# BF.1, BF.2, BF.5 parameters, sealed as S28 (D98) with PREREG_BF.md. Substrates from S14, S15, S17, S18 via scripts/bx6_lib.py.
+round_tu: 0.5
+bias_frac: 0.25
+BF1:
+  cell: {rule: T3b, n: 256, delta: 0.2, lam: 0.3}
+  seeds: [1500, 1519]
+  value: {quantize: 8, noise: 0.6, bias: 0.6}
+  time: {drop: [0.25, 0.5, 0.75], delay: [0.5, 1.0, 2.0], async: [0.5, 1.0, 2.0]}
+  BF1a: {locked_slack: 2, oci_ci_lower_min: 0.05, need: 3}
+  BF1b: {rho_max: -0.7, holds_min: 0.8}
+BF2:
+  seeds: [1600, 1619]
+  emergent: {rule: M1, b: 2.0, levels: [1.0, 2.0]}
+  embodied: {rules: [G4c_robust, X3, Z1], levels: [0.25, 0.5], reported_only: true, predicted_max_shared_advantage: 0.1}
+  BF2a: {statistic: paired_diff_locked, ci: 0.95, draws: 2000, lower_gt: 0.0}
+BF5:
+  seeds: [1700, 1719]
+  rules: [G4c_robust, X3, Z1]
+  budgets:
+    4: [[0.5, 4], [1.0, 16], [2.0, 256], [4.0, 65536]]
+    2: [[0.5, 2], [1.0, 4], [2.0, 16], [4.0, 256]]
+  BF5a: {rho_max: -0.7, holds_min: 0.8}
+  BF5b: {min_gap: 0.2, need_rules: 2}

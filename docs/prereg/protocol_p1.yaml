@@ -1,0 +1,8 @@
+# P1 parameters, sealed as S9 (D29) with PREREG_P1.md (sha256-concat over PREREG_P1.md then this file). Thresholds: S1.
+substrate: {topology: all_to_all, beta: 1.0, spread: 0.5, freq_sampling: random, dt: 0.01, run_tu: 1000, window: [500, 1000], record_tu: 0.1}
+grid: {N: [16, 32, 64, 128, 256], K: [0, 0.5, 1.0, 1.5, 2.0, 3.0, 4.0], seeds: 20}
+alpha_ci: {draws: 5000, level: 0.95}
+G1: {rule: "some K: alpha CI lower > 0 and surrogate alpha CI includes 0 at that K"}
+control: {K: 0, expect: "alpha CI includes 0 (reported)"}
+locked: {tolerance: 0.01, reference_quantile: 0.1}
+hysteresis: {N: 256, seeds: 5, K_max: 4.0, leg_tu: 2000, bins: 40}

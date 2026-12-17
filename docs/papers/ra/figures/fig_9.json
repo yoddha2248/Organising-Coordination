@@ -1,0 +1,19 @@
+{
+ "figure": 9,
+ "title": "The staleness law",
+ "caption": "Left: threshold under the hold semantics, relative to an ideal channel, against tempo × information age (N 256). At tempo 0 age costs nothing; otherwise the cost ranks with tempo × age (Spearman 0.96, BX6b). Right: agents that act alone when news is missing pay in proportion to the news lost (BX6a). Holding beats going alone under loss (BX6c).",
+ "numbers": {
+  "rho_hold_256": {
+   "value": 0.9585823118002744,
+   "source": "results/gates/BX6b.json",
+   "path": [
+    "rows_ii",
+    {
+     "N": 256
+    },
+    "spearman"
+   ],
+   "fmt": "{:.2f}"
+  }
+ }
+}

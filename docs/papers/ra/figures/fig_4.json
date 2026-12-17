@@ -1,0 +1,39 @@
+{
+ "figure": 4,
+ "title": "The price of difference, and the Coasean ceiling",
+ "caption": "Left: the threshold grows faster than the spread of natural paces, from 2.02 to 2.56 times it (G2; 95% CI shaded). Right: phase of net output with a per-link cost, from PL9 (step 0.125) and PL12 (step 0.0625), 40 fresh seeds each; filled markers are bootstrap-robust (≥ 0.90), open markers are not. At the low cost every phase is robust somewhere; at the higher cost the bounded band is contiguous but its best cell reaches 0.896, short of the sealed 0.90 (PL9a, PL9b, PL12a failed; Section 4).",
+ "numbers": {
+  "Kc_sigma_lo": {
+   "value": 2.023143046840957,
+   "source": "results/gates/G2.json",
+   "path": [
+    "rows",
+    0,
+    "K_c_over_sigma"
+   ],
+   "fmt": "{:.2f}"
+  },
+  "Kc_sigma_hi": {
+   "value": 2.5630932343960233,
+   "source": "results/gates/G2.json",
+   "path": [
+    "rows",
+    -1,
+    "K_c_over_sigma"
+   ],
+   "fmt": "{:.2f}"
+  },
+  "pl12_best": {
+   "value": 0.896,
+   "source": "results/gates/PL12a.json",
+   "path": [
+    "cells_cost",
+    {
+     "K": 1.1875
+    },
+    "robust_frac"
+   ],
+   "fmt": "{:.3f}"
+  }
+ }
+}

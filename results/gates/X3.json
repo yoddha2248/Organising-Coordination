@@ -1,0 +1,202 @@
+{
+ "gate": "X3",
+ "pass": true,
+ "rows": [
+  {
+   "regime": "stationary",
+   "arm": "H",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "stationary",
+   "arm": "H10",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "stationary",
+   "arm": "HO",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "stationary",
+   "arm": "VL",
+   "predicted_possible": false,
+   "locked": 0,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "fast",
+   "arm": "H",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "fast",
+   "arm": "H10",
+   "predicted_possible": true,
+   "locked": 9,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "fast",
+   "arm": "HO",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "fast",
+   "arm": "VL",
+   "predicted_possible": false,
+   "locked": 0,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "weak",
+   "arm": "H",
+   "predicted_possible": true,
+   "locked": 4,
+   "ref_locked": 4,
+   "agree": true
+  },
+  {
+   "regime": "weak",
+   "arm": "H10",
+   "predicted_possible": true,
+   "locked": 4,
+   "ref_locked": 4,
+   "agree": true
+  },
+  {
+   "regime": "weak",
+   "arm": "HO",
+   "predicted_possible": true,
+   "locked": 4,
+   "ref_locked": 4,
+   "agree": true
+  },
+  {
+   "regime": "weak",
+   "arm": "VL",
+   "predicted_possible": false,
+   "locked": 0,
+   "ref_locked": 4,
+   "agree": true
+  },
+  {
+   "regime": "small",
+   "arm": "H",
+   "predicted_possible": true,
+   "locked": 7,
+   "ref_locked": 7,
+   "agree": true
+  },
+  {
+   "regime": "small",
+   "arm": "H10",
+   "predicted_possible": true,
+   "locked": 8,
+   "ref_locked": 7,
+   "agree": true
+  },
+  {
+   "regime": "small",
+   "arm": "HO",
+   "predicted_possible": true,
+   "locked": 7,
+   "ref_locked": 7,
+   "agree": true
+  },
+  {
+   "regime": "small",
+   "arm": "VL",
+   "predicted_possible": false,
+   "locked": 0,
+   "ref_locked": 7,
+   "agree": true
+  },
+  {
+   "regime": "step",
+   "arm": "H",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "step",
+   "arm": "H10",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "step",
+   "arm": "HO",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "step",
+   "arm": "VL",
+   "predicted_possible": false,
+   "locked": 0,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "ramp",
+   "arm": "H",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "ramp",
+   "arm": "H10",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "ramp",
+   "arm": "HO",
+   "predicted_possible": true,
+   "locked": 10,
+   "ref_locked": 10,
+   "agree": true
+  },
+  {
+   "regime": "ramp",
+   "arm": "VL",
+   "predicted_possible": false,
+   "locked": 0,
+   "ref_locked": 10,
+   "agree": true
+  }
+ ],
+ "frac": 1.0,
+ "commit": "c42cae7",
+ "protocol": "docs/studies/centre/PREREG_CE1.md (S15)",
+ "summary": "closed form agrees in 24 of 24 cells (1.00)"
+}

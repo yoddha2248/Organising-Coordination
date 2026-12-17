@@ -1,0 +1,7 @@
+# PL12 parameters, sealed as S29 (D102) with PREREG_PL12.md. Substrate = P2.1F part 1 (S12); finer K grid inside PL9's band.
+substrate: {beta: 1.0, freq_sampling: random, dt: 0.01, run_tu: 1000, window: [500, 1000]}
+part1: {sigma: [0.5], K_over_sigma: [2.0, 2.125, 2.25, 2.375, 2.5, 2.625, 2.75], N: [16, 32, 64, 128, 256], seeds: [1800, 1839], record_tu: 1.0}
+bootstrap: {draws: 2000, level: 0.95}
+G2: {alpha_cross: 0.5}
+G2c: {sigma: 0.5, costs: [0.02, 0.1], robust: 0.90}
+PL12a: {cost: 0.1, phase: bounded, robust: 0.90}

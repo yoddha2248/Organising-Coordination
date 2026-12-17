@@ -1,0 +1,205 @@
+{
+ "gate": "BX4b",
+ "pass": false,
+ "rows": [
+  {
+   "arm": "beta0",
+   "b": 1.5,
+   "D": 0.05,
+   "balance": 0.49588906250000003,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "beta0",
+   "b": 1.5,
+   "D": 0.15,
+   "balance": 0.49766855468749993,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "beta0",
+   "b": 1.5,
+   "D": 0.3,
+   "balance": 0.4986908203125,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "beta0",
+   "b": 2.0,
+   "D": 0.05,
+   "balance": 0.5238328125,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "beta0",
+   "b": 2.0,
+   "D": 0.15,
+   "balance": 0.49804003906250005,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "beta0",
+   "b": 2.0,
+   "D": 0.3,
+   "balance": 0.49889042968749997,
+   "locked": 0.998046875,
+   "ok": true
+  },
+  {
+   "arm": "beta0",
+   "b": 2.5,
+   "D": 0.05,
+   "balance": 0.62810625,
+   "locked": 1.0,
+   "ok": false
+  },
+  {
+   "arm": "beta0",
+   "b": 2.5,
+   "D": 0.15,
+   "balance": 0.500719921875,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "beta0",
+   "b": 2.5,
+   "D": 0.3,
+   "balance": 0.4987921875,
+   "locked": 0.998828125,
+   "ok": true
+  },
+  {
+   "arm": "beta0",
+   "b": 3.0,
+   "D": 0.05,
+   "balance": 0.668359375,
+   "locked": 1.0,
+   "ok": false
+  },
+  {
+   "arm": "beta0",
+   "b": 3.0,
+   "D": 0.15,
+   "balance": 0.5367931640625,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "beta0",
+   "b": 3.0,
+   "D": 0.3,
+   "balance": 0.49915234374999995,
+   "locked": 0.996875,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 1.5,
+   "D": 0.05,
+   "balance": 0.525471875,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 1.5,
+   "D": 0.15,
+   "balance": 0.5439218749999999,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 1.5,
+   "D": 0.3,
+   "balance": 0.5468808593750001,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 2.0,
+   "D": 0.05,
+   "balance": 0.5288685546874999,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 2.0,
+   "D": 0.15,
+   "balance": 0.5294787109375,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 2.0,
+   "D": 0.3,
+   "balance": 0.5349962890625001,
+   "locked": 0.998828125,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 2.5,
+   "D": 0.05,
+   "balance": 0.546875,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 2.5,
+   "D": 0.15,
+   "balance": 0.52446640625,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 2.5,
+   "D": 0.3,
+   "balance": 0.5266433593750001,
+   "locked": 0.9984375,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 3.0,
+   "D": 0.05,
+   "balance": 0.5691458984375,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 3.0,
+   "D": 0.15,
+   "balance": 0.5130884765625,
+   "locked": 1.0,
+   "ok": true
+  },
+  {
+   "arm": "gamma4",
+   "b": 3.0,
+   "D": 0.3,
+   "balance": 0.5218244140625,
+   "locked": 0.997265625,
+   "ok": true
+  }
+ ],
+ "dm1_two_part_imbalance": [
+  0.17778125,
+  0.4480767578124999
+ ],
+ "commit": "aa2b819",
+ "protocol": "docs/studies/bridge/PREREG_BX2.md (S26)",
+ "summary": "low-drag centres (beta0, gamma4): 22 of 24 cells balanced within 0.5 \u00b1 0.1 and locked \u2265 0.9 (balance 0.50\u20130.67); DM1's two-part centre imbalance 0.18\u20130.45"
+}

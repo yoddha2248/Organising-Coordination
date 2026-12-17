@@ -1,0 +1,59 @@
+{
+ "gate": "Z4",
+ "pass": true,
+ "rows": [
+  {
+   "mode": "flat",
+   "kappa": 0.0,
+   "others_locked": 10,
+   "mean": 0.09244381872158901
+  },
+  {
+   "mode": "top",
+   "kappa": 1.0,
+   "others_locked": 10,
+   "mean": 0.05756133742872523
+  },
+  {
+   "mode": "top",
+   "kappa": 2.0,
+   "others_locked": 10,
+   "mean": 0.0634020828406288
+  },
+  {
+   "mode": "peer",
+   "kappa": 1.0,
+   "others_locked": 10,
+   "mean": 0.08072312944057215
+  },
+  {
+   "mode": "peer",
+   "kappa": 2.0,
+   "others_locked": 10,
+   "mean": 0.0723661260715299
+  }
+ ],
+ "comps": [
+  {
+   "kappa": 1.0,
+   "diff": -0.034882481292863775,
+   "ci": [
+    -0.05652803366315883,
+    -0.016204036043436502
+   ],
+   "ok": true
+  },
+  {
+   "kappa": 2.0,
+   "diff": -0.029041735880960207,
+   "ci": [
+    -0.037707901153920934,
+    -0.020626067906885554
+   ],
+   "ok": true
+  }
+ ],
+ "commit": "86723cd",
+ "protocol": "docs/studies/centre/PREREG_CE3.md (S17)",
+ "summary": "others locked: flat 0.0: 10, top 1.0: 10, top 2.0: 10, peer 1.0: 10, peer 2.0: 10; contagion: flat 0.0: +0.092, top 1.0: +0.058, top 2.0: +0.063, peer 1.0: +0.081, peer 2.0: +0.072; top \u2212 flat: \u03ba 1.0: -0.035 [-0.057, -0.016], \u03ba 2.0: -0.029 [-0.038, -0.021]"
+}

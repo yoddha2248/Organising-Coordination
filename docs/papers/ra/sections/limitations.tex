@@ -1,0 +1,27 @@
+\section{Limitations}\label{sec:limits}
+
+\paragraph{What failed.} Table~\ref{tab:failures} collects every gate in this paper's scope that failed as sealed, its attribution, and what it narrows. Each also appears in the section of the claim it bears on. We have not re-sealed any failed gate with an easier criterion. Where a failure led to a new test (G1r after G1's surrogate, G2eF after G2e, BF.1 after BX9a, PL9 and PL12 after G2c and G2cF), the new test was sealed on fresh seeds before it ran, and both results are reported.
+
+\begin{table}[t]\centering\footnotesize
+\caption{Every failed gate in scope, its attribution and what it narrows.}\label{tab:failures}
+\begin{tabular}{@{}p{0.15\linewidth}p{0.4\linewidth}p{0.37\linewidth}@{}}\toprule
+Gate & Attribution & What it narrows \\\midrule
+G1r & surrogate teams reuse locked agents from 20 runs; design error & the threshold rests on $\alpha$ and the $K=0$ control \\
+G2e & grid gap between $0.64$ and $0.85\,K_c$; G2eF passes & early warning claimed from G2eF only \\
+G2c, G2cF, PL9a, PL9b, PL12a & bounded band near the critical point; best cell $\nplTwelveBest$ & the Coasean ceiling claimed only for cheap links \\
+G4n & gains only in runs where modules merged & ``peers scale only by merging'' \\
+G4m, G4s & gradual merge at $K=1.5$ & merge claims at $K\geq 2$ only \\
+X4, X4F, Y4 & imposition is mostly jitter & no ranking of coordinators by imposition \\
+X6, X6F & offsets belong to the firms & stated as a finding \\
+V & multistable mosaic under body and reflection & recovery reported descriptively \\
+BX1, BX2 & eight firms with wider tempo span, top $\kappa=1$ & size the top to the spread and the number of firms \\
+BX3 & first-order agents, average-of-members coordinator just above its ceiling & the cliff contrast at second order \\
+BX4b & nothing settles a tipped arrangement & low drag necessary, not sufficient \\
+BX9a & knife-edge coordinator cell; closed by BF1a & value robustness from BF.1 \\
+BX9b & emergent order ignores shared delay & a finding; sealed by BF2a \\
+BF5a & two levels per cycle too coarse & freshness down to a resolution floor \\\bottomrule
+\end{tabular}\end{table}
+
+\paragraph{What the models cannot say.} Everything here comes from minimal models: agents that keep a pace and adjust it, and workers that can only hurry or wait. Coordination is a quantity we control rather than infer, which is the point of the method and also its limit, since a language model does not keep a pace as an oscillator does. Whether tempo, information age and coherence have usable analogues in agent teams is what Section~\ref{sec:predictions} tests. The models measure the cost of difference and what a coordinator saves; they cannot measure what difference buys in breadth, because a pace has no skills; that side of the ledger is the subject of work on collective intelligence and the value of diverse problem solvers \citep{woolley2010collective,hong2004diverse}. They measure coordinated output and identity, not prices or markets. Concentration here is of members within a coupled field; any link to market concentration is an analogy (Section~\ref{sec:discussion}).
+
+\paragraph{Scope of the evidence.} Teams range from 16 to 1024 members (mostly 128 and 256), and down to 2 in the direction table; tempos, couplings and costs span the grids stated in each protocol (Appendix A). Results were checked at a second scale, on sparse graphs and for first-order agents where stated (BX1--BX3); elsewhere they hold for the conditions tested. Several regularities reported here were noticed after the fact (the concentration correlation in Section~\ref{sec:mosaic}, the spread of information age in Section~\ref{sec:clock}); they are labelled as such and are not gated.

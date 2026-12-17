@@ -1,0 +1,27 @@
+# BX.4 Tier A½ protocol (sealed with PREREG_BX4.md as S20; D79). Model: src/mct/discrete.py.
+model: {p0: 0.5, gamma: 0.05, lo: 0.05, hi: 0.95}
+seeds: [900, 911]
+part1: {N: [128, 256], L: [4, 8, 16, 32], topology: board, b: 1.0, K: {start: 0.0, stop: 0.9, step: 0.025}, rounds: 6000, window: [3000, 6000]}
+part2:
+  N: 128
+  L: 16
+  ready: 2
+  K: [0.3, 0.5]
+  steps: [0.0, 0.1, 0.2, 0.3]
+  step_round: 2000
+  rounds: 6000
+  window: [4000, 6000]
+  centres:
+    board: null
+    reactive_KP0.05: {K_P: 0.05, K_I: 0.0, leak: 0.0}
+    reactive_KP0.2: {K_P: 0.2, K_I: 0.0, leak: 0.0}
+    pace_leak0: {K_P: 0.05, K_I: 0.002, leak: 0.0}
+    pace_leak0.005: {K_P: 0.05, K_I: 0.002, leak: 0.005}
+    pace_leak0.02: {K_P: 0.05, K_I: 0.002, leak: 0.02}
+part3: {N: 128, L: 16, ready: 2, topology: [board, ring], b: [1.0, 0.3, 0.1], K: [0.1, 0.2, 0.3, 0.4, 0.6, 0.8, 1.0], rounds: 6000, window: [3000, 6000]}
+part4: {N: 128, L: [8, 16], b: [1.0, 0.5, 0.3, 0.2, 0.1], K: {start: 0.0, stop: 1.5, step: 0.025}, rounds: 6000, window: [3000, 6000], reported_only: true}
+ready_rule: "part 1 and part 4: ready = round(L / 8) steps (L 4: 0, i.e. only step 0); parts 2 and 3: ready 2"
+BX7a: {level: 0.3, band: [0.85, 1.15], decreasing_in_L: true}
+BX7b: {steps: [0.2, 0.3], pace: pace_leak0, reactive: [reactive_KP0.05, reactive_KP0.2], leak_order: [pace_leak0, pace_leak0.005, pace_leak0.02], pace_tol: 0.02, pace_reference: board}
+BX7c: {score: r_loc, rho_min: 0.8, pooled_and_within_topology: true}
+bootstrap: {draws: 2000, seed: 0, paired_over_seeds: true}

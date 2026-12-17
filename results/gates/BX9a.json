@@ -1,0 +1,29 @@
+{
+ "gate": "BX9a",
+ "pass": false,
+ "held": 12,
+ "n": 15,
+ "failures": [
+  {
+   "contrast": "G4c",
+   "kind": "noise",
+   "level": 0.6,
+   "summary": "locked 10/10, OCI 0.076 [0.052, 0.100]"
+  },
+  {
+   "contrast": "G4c",
+   "kind": "quantize",
+   "level": 8,
+   "summary": "locked 10/10, OCI 0.075 [0.052, 0.100]"
+  },
+  {
+   "contrast": "G4c",
+   "kind": "bias",
+   "level": 0.6,
+   "summary": "locked 10/10, OCI 0.076 [0.051, 0.103]"
+  }
+ ],
+ "commit": "75ca745",
+ "protocol": "docs/studies/bridge/PREREG_BX6.md (S24)",
+ "summary": "value imperfections at the moderate level: 12 of 15 rule contrasts hold (bar 14); failures: G4c under noise 0.6: locked 10/10, OCI 0.076 [0.052, 0.100]; G4c under quantize 8: locked 10/10, OCI 0.075 [0.052, 0.100]; G4c under bias 0.6: locked 10/10, OCI 0.076 [0.051, 0.103]"
+}

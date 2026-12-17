@@ -1,0 +1,27 @@
+{
+ "figure": 6,
+ "title": "A coordinator federates",
+ "caption": "Left: the rhythm-tracking coordinator locks firms of different tempos at their own offsets (G4c; bold = the cell passes its sealed criterion). Right: with nested centres, a top keeps more of each firm's identity than peer links between the firm centres (OCI difference 0.23 at κ 1, Z2), at 0.98 of the flat team's coordinated output (Z1).",
+ "numbers": {
+  "z2_diff_k1": {
+   "value": 0.22806449179608404,
+   "source": "results/gates/Z2.json",
+   "path": [
+    "rows",
+    0,
+    "diff"
+   ],
+   "fmt": "{:.2f}"
+  },
+  "z1_yc_k1": {
+   "value": 0.9786016471737575,
+   "source": "results/gates/Z1.json",
+   "path": [
+    "rows",
+    1,
+    "yc_ratio"
+   ],
+   "fmt": "{:.2f}"
+  }
+ }
+}

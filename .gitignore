@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# LaTeX build output (docs/papers/ra)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+docs/papers/ra/main.pdf
+# PNG previews the figure scripts write beside the PDFs the paper includes
+docs/papers/ra/figures/*.png
+# run logs written by the study runners
+results/**/*.log
+results/**/*.err

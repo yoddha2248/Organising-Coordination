@@ -1,0 +1,9 @@
+# Python packages pinned to the reference environment that produced the committed results: Python 3.13 on
+# Linux x86-64. scripts/paper/appendix.py needs Python 3.12 or newer. On another platform (tested: Windows 11) long
+# integrations of chaotic many-body dynamics diverge at round-off: gate verdicts and statistics reproduce,
+# trajectory-level values (energy drift, steady r) differ in their last digits (paper, Appendix E).
+numpy==2.5.3
+scipy==1.18.1
+PyYAML==6.0.3
+pytest==9.1.1
+matplotlib==3.11.2   # scripts/paper (figures); scripts/paper/appendix.py needs Python 3.12 or newer

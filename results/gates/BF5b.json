@@ -1,0 +1,19 @@
+{
+ "gate": "BF5b",
+ "pass": true,
+ "rows": [
+  {
+   "budget": 4,
+   "rules_with_gap": 3,
+   "ok": true
+  },
+  {
+   "budget": 2,
+   "rules_with_gap": 2,
+   "ok": true
+  }
+ ],
+ "summary": "4 bits/tu: frequent \u2265 rare + 0.2 in 3/3 rules; 2 bits/tu: frequent \u2265 rare + 0.2 in 2/3 rules",
+ "commit": "22a8e0a",
+ "protocol": "docs/studies/ra/PREREG_BF.md (S28)"
+}

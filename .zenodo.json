@@ -1,0 +1,30 @@
+{
+  "upload_type": "software",
+  "title": "Organising coordination: code, sealed protocols and results (v0.2)",
+  "creators": [
+    {
+      "name": "Hagan, Ajay",
+      "affiliation": "Spanda Research"
+    }
+  ],
+  "description": "Simulation code, the sealed pre-registered protocols (byte for byte), every result file and gate record, and the scripts that redraw each figure and print each value of the working paper 'Organising coordination: thresholds, coordinators and the clock in minimal agent teams'. Code is Apache-2.0; result files and the paper are CC BY 4.0. An AI system, Claude (Anthropic), wrote and ran the code under the author's direction.",
+  "license": "Apache-2.0",
+  "version": "0.2",
+  "keywords": [
+    "coordination",
+    "multi-agent systems",
+    "Kuramoto model",
+    "synchronisation",
+    "economics of artificial intelligence",
+    "pre-registration",
+    "language-model agents"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.XXXXXXX",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-workingpaper",
+      "scheme": "doi"
+    }
+  ]
+}

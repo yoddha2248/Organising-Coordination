@@ -1,0 +1,37 @@
+{
+ "gate": "M4",
+ "pass": true,
+ "rows": [
+  {
+   "N": 128,
+   "D": 0.0,
+   "two_part_locked": 0.8546875,
+   "centroid_locked": 0.0359375,
+   "ok": true
+  },
+  {
+   "N": 128,
+   "D": 0.05,
+   "two_part_locked": 0.82734375,
+   "centroid_locked": 0.01328125,
+   "ok": true
+  },
+  {
+   "N": 256,
+   "D": 0.0,
+   "two_part_locked": 0.850390625,
+   "centroid_locked": 0.05078125,
+   "ok": true
+  },
+  {
+   "N": 256,
+   "D": 0.05,
+   "two_part_locked": 0.819921875,
+   "centroid_locked": 0.01484375,
+   "ok": true
+  }
+ ],
+ "commit": "ce6785e",
+ "protocol": "docs/studies/mosaic/PREREG_DM1.md (S18)",
+ "summary": "N 128 D 0.0: two-part 0.85, centroid 0.04; N 128 D 0.05: two-part 0.83, centroid 0.01; N 256 D 0.0: two-part 0.85, centroid 0.05; N 256 D 0.05: two-part 0.82, centroid 0.01"
+}

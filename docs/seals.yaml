@@ -1,0 +1,199 @@
+# seal list of the RA release; sealed_commit and sealed_commit_date name the commit in the private working
+# repository that recorded each seal (this public repository starts from a fresh history; see README.md)
+seals:
+- id: S1
+  date: 2026-10-30
+  digest: fd3f9686c99b5d75a6eea34b8cc43b2cbceeee7e6080df8f121af27d271f2ce6
+  recipe: sha256-concat
+  files:
+  - docs/gate_thresholds.yaml
+  sealed_commit: e95519341fdce3ee7d7455ce06b541fa7fb0e8c4
+  sealed_commit_date: '2026-10-30T00:02:54+05:30'
+- id: S9
+  date: 2026-11-02
+  digest: 41a0b4dfd80468b4619bc0e5222cd09b0e3bce9d3a427b04f9164952de9112d7
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_P1.md
+  - docs/prereg/protocol_p1.yaml
+  sealed_commit: b04aa9e50adbd87cdf29d4cbe064739b683fb678
+  sealed_commit_date: '2026-11-02T12:33:10+05:30'
+- id: S10
+  date: 2026-11-02
+  digest: 017111a6fbb382e4c15b0c5183aa2ffe9d0b8b79c1e84d484c8ee3684eb4aa48
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_G1r.md
+  - docs/prereg/protocol_g1r.yaml
+  sealed_commit: d9ac2ae9bbc53615d0d098987ad6596a65accc72
+  sealed_commit_date: '2026-11-02T13:16:37+05:30'
+- id: S11
+  date: 2026-11-02
+  digest: 8129c19ada206b4a4bc29d4d394be3f1f6dc7c3397662ec6bc98a7d5ac5fdcdf
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_P2_1.md
+  - docs/prereg/protocol_p2_1.yaml
+  sealed_commit: 90c0fd5648487cd751003418adbdefd2c69db058
+  sealed_commit_date: '2026-11-02T16:32:14+05:30'
+- id: S12
+  date: 2026-11-02
+  digest: 63cbe12c51a780ca4d66b2c828ed374f3283fcc2c117c38d48805493e522fa94
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_P2_1F.md
+  - docs/prereg/protocol_p2_1f.yaml
+  sealed_commit: 90f45f75ba237c1d55681f65531611bf9544d9b5
+  sealed_commit_date: '2026-11-02T17:23:48+05:30'
+- id: S13
+  date: 2026-11-02
+  digest: 32cdec906548accf2d2c30dd17ab936b1f0709c77b8c21fc97bc728d2a1fa7ff
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_P3_1.md
+  - docs/prereg/protocol_p3_1.yaml
+  sealed_commit: 6c1ced9b8602b9720e835aa922fc291fd933301c
+  sealed_commit_date: '2026-11-02T19:29:10+05:30'
+- id: S14
+  date: 2026-11-02
+  digest: fe3bb776617336a5eb5a1cb0d2a42fe569f9f1a739765c52ec905aeb572ed2bf
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_P3_2.md
+  - docs/prereg/protocol_p3_2.yaml
+  sealed_commit: 484ad7935c75b5d2fa6f2a8b54fa6621c369b669
+  sealed_commit_date: '2026-11-02T21:49:58+05:30'
+- id: S15
+  date: 2026-11-03
+  digest: 74b733db62d574ce74751f0b45e00c0f58c68a1d4a2849157bfdc96fa07e34c6
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_CE1.md
+  - docs/prereg/protocol_ce1.yaml
+  sealed_commit: c42cae7580f31acb128635d08351fc61fe913e77
+  sealed_commit_date: '2026-11-03T06:13:55+05:30'
+- id: S16
+  date: 2026-11-03
+  digest: 54876878d675a6807bd58763f4bc7716e88cfdf236be297fd65e123c7abdcbcc
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_CE2.md
+  - docs/prereg/protocol_ce2.yaml
+  sealed_commit: f04cf9d3cf18a51cec843cfcdc4647c2ab4907dd
+  sealed_commit_date: '2026-11-03T06:56:53+05:30'
+- id: S17
+  date: 2026-11-03
+  digest: f90a4be6075ad5bfc3d19ed6d452e1177943b89cd27cb0fce0354558b4790c2e
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_CE3.md
+  - docs/prereg/protocol_ce3.yaml
+  sealed_commit: 86723cd4b86b915765a99a4b08985b2e89f5d198
+  sealed_commit_date: '2026-11-03T07:45:03+05:30'
+- id: S18
+  date: 2026-11-03
+  digest: 2e8978801f459b725156f40ebff4cad6da4c791f8a2134bcebf4b9bf52a3c102
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_DM1.md
+  - docs/prereg/protocol_dm1.yaml
+  sealed_commit: ce6785e19025d5932d916384ade735090863478f
+  sealed_commit_date: '2026-11-03T10:59:57+05:30'
+- id: S19
+  date: 2026-11-04
+  digest: fe7b50c29b25266d06fee4b1b5981dcd8eca185db3e59927c9c7dca15da855b5
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_BX3.md
+  - docs/prereg/protocol_bx3.yaml
+  sealed_commit: a74f0704192bb895ddd44b6470ce6aeb8afcac45
+  sealed_commit_date: '2026-11-04T20:27:52+05:30'
+- id: S20
+  date: 2026-11-04
+  digest: 71b5e7444bab832d6060bff17fe617044712c5b0b43d253b4e0ee09166a00122
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_BX4.md
+  - docs/prereg/protocol_bx4.yaml
+  sealed_commit: e9499f3c65e7df1a315aba8b5653ed12ca7bb2a3
+  sealed_commit_date: '2026-11-04T23:27:53+05:30'
+- id: S21
+  date: 2026-11-05
+  digest: af439629cdc2ee154ebfad8194afba243914d5f47264003260ab776ddbea5118
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_BX7.md
+  - docs/prereg/protocol_bx7.yaml
+  sealed_commit: 09c92445b3058efee2ca175f4bc0eea64107b3a3
+  sealed_commit_date: '2026-11-05T03:41:22+05:30'
+- id: S22
+  date: 2026-11-05
+  digest: 21bf6880edce35b789df44ece3a212f9afc4fa3b8bb4f76bd9c74b1a2af99dd5
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_BX5.md
+  - docs/prereg/protocol_bx5.yaml
+  sealed_commit: ac1275a08c8e2444cf15158a05625f501b0f24b3
+  sealed_commit_date: '2026-11-05T04:38:54+05:30'
+- id: S23
+  date: 2026-11-05
+  digest: 019da11f636c57b04b7c6b7f53990526c0e726b9b36ece02045527a7b558d01a
+  recipe: sha256-concat
+  files:
+  - results/studies/bridge/bx5/predictions.json
+  sealed_commit: 1bf3b4ede5d04e1d36eb7d3904411a7db0570313
+  sealed_commit_date: '2026-11-05T04:41:01+05:30'
+- id: S24
+  date: 2026-11-05
+  digest: d5579dc599ee554bcc853b188fe73361a838f0282c3f64d60efcfa8a4f780af1
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_BX6.md
+  - docs/prereg/protocol_bx6.yaml
+  sealed_commit: 988f394b456d781654a287ee2b088d36e1357bed
+  sealed_commit_date: '2026-11-05T06:27:20+05:30'
+- id: S25
+  date: 2026-11-05
+  digest: 17209096dfcd46dee8469ee429b95d886a6947032633f1a0b66e45605e131dda
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_BX1.md
+  - docs/prereg/protocol_bx1.yaml
+  sealed_commit: 988f394b456d781654a287ee2b088d36e1357bed
+  sealed_commit_date: '2026-11-05T06:27:20+05:30'
+- id: S26
+  date: 2026-11-05
+  digest: 721f196e5868ae13d41fdc3ae360bfcc75e2ddd21ffeed13ef7fa3a9cd77e179
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_BX2.md
+  - docs/prereg/protocol_bx2.yaml
+  sealed_commit: 988f394b456d781654a287ee2b088d36e1357bed
+  sealed_commit_date: '2026-11-05T06:27:20+05:30'
+- id: S27
+  date: 2026-11-14
+  digest: b311520e7ad6cbe317438d3a280a1cda0e28a15e36c0d4da30b40629c222797a
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_PL9.md
+  - docs/prereg/protocol_pl9.yaml
+  sealed_commit: a79d2fce1f547be9616f1c72621d78f5b52bd191
+  sealed_commit_date: '2026-11-14T13:42:28+05:30'
+- id: S28
+  date: 2026-11-14
+  digest: 3905facf8182187f6bca7906dd1fa4be9e095235be3b985327936e3b15f5ae57
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_BF.md
+  - docs/prereg/protocol_bf.yaml
+  sealed_commit: a79d2fce1f547be9616f1c72621d78f5b52bd191
+  sealed_commit_date: '2026-11-14T13:42:28+05:30'
+- id: S29
+  date: 2026-11-14
+  digest: ba6d0ef8546de1049c9917820f6f2bff4eff14aeb614f8de196a0d344fb68ea1
+  recipe: sha256-concat
+  files:
+  - docs/prereg/PREREG_PL12.md
+  - docs/prereg/protocol_pl12.yaml
+  sealed_commit: 59433d3ba75b28f9efb475fe43351a95e97c9056
+  sealed_commit_date: '2026-11-14T17:46:38+05:30'

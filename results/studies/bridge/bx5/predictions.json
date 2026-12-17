@@ -1,0 +1,3486 @@
+{
+ "protocol": "docs/studies/bridge/PREREG_BX5.md (S22)",
+ "commit": "ac1275a",
+ "n_sealed": 111,
+ "n_g6n_informative": 55,
+ "by_family": {
+  "channel": {
+   "pairs": 80,
+   "sealed": 74,
+   "g6n_informative": 18
+  },
+  "grain": {
+   "pairs": 8,
+   "sealed": 0,
+   "g6n_informative": 0
+  },
+  "centre": {
+   "pairs": 48,
+   "sealed": 37,
+   "g6n_informative": 37
+  },
+  "topology": {
+   "pairs": 8,
+   "sealed": 0,
+   "g6n_informative": 0
+  }
+ },
+ "rows": [
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0297,
+    0.02,
+    0.008
+   ],
+   "se_by_K": [
+    0.008,
+    0.0068,
+    0.0035
+   ],
+   "mid_scale_diff": 0.02,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0255,
+    0.0408,
+    0.0845
+   ],
+   "se_by_K": [
+    0.0041,
+    0.0033,
+    0.0025
+   ],
+   "mid_scale_diff": 0.0408,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.1327,
+    0.1898,
+    0.1818
+   ],
+   "se_by_K": [
+    0.0093,
+    0.0088,
+    0.0116
+   ],
+   "mid_scale_diff": 0.1898,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0673,
+    0.0945,
+    0.0879
+   ],
+   "se_by_K": [
+    0.0048,
+    0.0046,
+    0.0065
+   ],
+   "mid_scale_diff": 0.0945,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0666,
+    0.0938,
+    0.0537
+   ],
+   "se_by_K": [
+    0.0088,
+    0.008,
+    0.0066
+   ],
+   "mid_scale_diff": 0.0938,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0529,
+    0.1071,
+    0.1893
+   ],
+   "se_by_K": [
+    0.0044,
+    0.0047,
+    0.0042
+   ],
+   "mid_scale_diff": 0.1071,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.1831,
+    0.3214,
+    0.3807
+   ],
+   "se_by_K": [
+    0.0115,
+    0.0126,
+    0.0109
+   ],
+   "mid_scale_diff": 0.3214,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0918,
+    0.1602,
+    0.1882
+   ],
+   "se_by_K": [
+    0.0059,
+    0.0067,
+    0.0064
+   ],
+   "mid_scale_diff": 0.1602,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.103,
+    0.1698,
+    0.1739
+   ],
+   "se_by_K": [
+    0.0094,
+    0.0081,
+    0.0116
+   ],
+   "mid_scale_diff": 0.1698,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0418,
+    0.0536,
+    0.0034
+   ],
+   "se_by_K": [
+    0.0045,
+    0.0036,
+    0.0063
+   ],
+   "mid_scale_diff": 0.0536,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0369,
+    0.0737,
+    0.0458
+   ],
+   "se_by_K": [
+    0.0066,
+    0.0063,
+    0.0053
+   ],
+   "mid_scale_diff": 0.0737,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0274,
+    0.0662,
+    0.1048
+   ],
+   "se_by_K": [
+    0.0032,
+    0.0032,
+    0.0026
+   ],
+   "mid_scale_diff": 0.0662,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.1534,
+    0.3013,
+    0.3728
+   ],
+   "se_by_K": [
+    0.0112,
+    0.0128,
+    0.0111
+   ],
+   "mid_scale_diff": 0.3013,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0664,
+    0.1194,
+    0.1037
+   ],
+   "se_by_K": [
+    0.0053,
+    0.0058,
+    0.0057
+   ],
+   "mid_scale_diff": 0.1194,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0662,
+    -0.0961,
+    -0.1281
+   ],
+   "se_by_K": [
+    0.0091,
+    0.0075,
+    0.0105
+   ],
+   "mid_scale_diff": -0.0961,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0144,
+    0.0126,
+    0.1014
+   ],
+   "se_by_K": [
+    0.0041,
+    0.0034,
+    0.0066
+   ],
+   "mid_scale_diff": 0.0126,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0503,
+    0.1316,
+    0.1989
+   ],
+   "se_by_K": [
+    0.0079,
+    0.0093,
+    0.0093
+   ],
+   "mid_scale_diff": 0.1316,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0246,
+    0.0658,
+    0.1002
+   ],
+   "se_by_K": [
+    0.0039,
+    0.0048,
+    0.005
+   ],
+   "mid_scale_diff": 0.0658,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.25 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.1165,
+    0.2276,
+    0.327
+   ],
+   "se_by_K": [
+    0.0107,
+    0.012,
+    0.0111
+   ],
+   "mid_scale_diff": 0.2276,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b0.25 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0389,
+    0.0532,
+    -0.0012
+   ],
+   "se_by_K": [
+    0.0047,
+    0.0044,
+    0.0057
+   ],
+   "mid_scale_diff": 0.0532,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0175,
+    0.027,
+    0.0157
+   ],
+   "se_by_K": [
+    0.0053,
+    0.005,
+    0.0027
+   ],
+   "mid_scale_diff": 0.027,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0146,
+    0.0385,
+    0.0847
+   ],
+   "se_by_K": [
+    0.0026,
+    0.0023,
+    0.0018
+   ],
+   "mid_scale_diff": 0.0385,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.1025,
+    0.2287,
+    0.2124
+   ],
+   "se_by_K": [
+    0.0076,
+    0.0081,
+    0.009
+   ],
+   "mid_scale_diff": 0.2287,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0507,
+    0.1135,
+    0.1047
+   ],
+   "se_by_K": [
+    0.0039,
+    0.0042,
+    0.0047
+   ],
+   "mid_scale_diff": 0.1135,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0703,
+    0.1234,
+    0.0659
+   ],
+   "se_by_K": [
+    0.0062,
+    0.0062,
+    0.0063
+   ],
+   "mid_scale_diff": 0.1234,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.045,
+    0.1049,
+    0.1878
+   ],
+   "se_by_K": [
+    0.0032,
+    0.0034,
+    0.0031
+   ],
+   "mid_scale_diff": 0.1049,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.1472,
+    0.3367,
+    0.4428
+   ],
+   "se_by_K": [
+    0.009,
+    0.0112,
+    0.0072
+   ],
+   "mid_scale_diff": 0.3367,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.073,
+    0.1672,
+    0.2195
+   ],
+   "se_by_K": [
+    0.0046,
+    0.0058,
+    0.0042
+   ],
+   "mid_scale_diff": 0.1672,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.085,
+    0.2016,
+    0.1967
+   ],
+   "se_by_K": [
+    0.0066,
+    0.0085,
+    0.0087
+   ],
+   "mid_scale_diff": 0.2016,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0362,
+    0.075,
+    0.02
+   ],
+   "se_by_K": [
+    0.0031,
+    0.0037,
+    0.0048
+   ],
+   "mid_scale_diff": 0.075,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0528,
+    0.0964,
+    0.0502
+   ],
+   "se_by_K": [
+    0.0051,
+    0.0054,
+    0.0049
+   ],
+   "mid_scale_diff": 0.0964,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0304,
+    0.0664,
+    0.1031
+   ],
+   "se_by_K": [
+    0.0025,
+    0.0027,
+    0.002
+   ],
+   "mid_scale_diff": 0.0664,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.1297,
+    0.3096,
+    0.4271
+   ],
+   "se_by_K": [
+    0.0081,
+    0.0119,
+    0.0077
+   ],
+   "mid_scale_diff": 0.3096,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0584,
+    0.1287,
+    0.1349
+   ],
+   "se_by_K": [
+    0.0039,
+    0.0052,
+    0.0037
+   ],
+   "mid_scale_diff": 0.1287,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0322,
+    -0.1053,
+    -0.1464
+   ],
+   "se_by_K": [
+    0.0055,
+    0.0069,
+    0.0088
+   ],
+   "mid_scale_diff": -0.1053,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0058,
+    -0.0086,
+    0.0831
+   ],
+   "se_by_K": [
+    0.0025,
+    0.0025,
+    0.0054
+   ],
+   "mid_scale_diff": -0.0086,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0447,
+    0.108,
+    0.2304
+   ],
+   "se_by_K": [
+    0.0045,
+    0.0065,
+    0.0086
+   ],
+   "mid_scale_diff": 0.108,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0222,
+    0.0537,
+    0.1149
+   ],
+   "se_by_K": [
+    0.0022,
+    0.0033,
+    0.0044
+   ],
+   "mid_scale_diff": 0.0537,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.25 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0769,
+    0.2133,
+    0.3768
+   ],
+   "se_by_K": [
+    0.0067,
+    0.0101,
+    0.0095
+   ],
+   "mid_scale_diff": 0.2133,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b0.25 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.028,
+    0.0623,
+    0.0318
+   ],
+   "se_by_K": [
+    0.003,
+    0.0035,
+    0.0036
+   ],
+   "mid_scale_diff": 0.0623,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.02,
+    0.029,
+    0.0134
+   ],
+   "se_by_K": [
+    0.0047,
+    0.0035,
+    0.0021
+   ],
+   "mid_scale_diff": 0.029,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0132,
+    0.0358,
+    0.0834
+   ],
+   "se_by_K": [
+    0.0023,
+    0.0019,
+    0.0013
+   ],
+   "mid_scale_diff": 0.0358,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0862,
+    0.2537,
+    0.2495
+   ],
+   "se_by_K": [
+    0.0058,
+    0.0088,
+    0.0079
+   ],
+   "mid_scale_diff": 0.2537,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0431,
+    0.1272,
+    0.1256
+   ],
+   "se_by_K": [
+    0.0029,
+    0.0044,
+    0.0041
+   ],
+   "mid_scale_diff": 0.1272,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0621,
+    0.1434,
+    0.0842
+   ],
+   "se_by_K": [
+    0.0049,
+    0.005,
+    0.0048
+   ],
+   "mid_scale_diff": 0.1434,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0363,
+    0.1039,
+    0.1904
+   ],
+   "se_by_K": [
+    0.0025,
+    0.0032,
+    0.0024
+   ],
+   "mid_scale_diff": 0.1039,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.111,
+    0.3285,
+    0.5013
+   ],
+   "se_by_K": [
+    0.0064,
+    0.0106,
+    0.005
+   ],
+   "mid_scale_diff": 0.3285,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0556,
+    0.1647,
+    0.2521
+   ],
+   "se_by_K": [
+    0.0032,
+    0.0054,
+    0.0033
+   ],
+   "mid_scale_diff": 0.1647,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0662,
+    0.2247,
+    0.2361
+   ],
+   "se_by_K": [
+    0.0046,
+    0.0086,
+    0.0078
+   ],
+   "mid_scale_diff": 0.2247,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0298,
+    0.0913,
+    0.0423
+   ],
+   "se_by_K": [
+    0.0022,
+    0.0036,
+    0.0042
+   ],
+   "mid_scale_diff": 0.0913,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0421,
+    0.1144,
+    0.0708
+   ],
+   "se_by_K": [
+    0.0036,
+    0.0044,
+    0.004
+   ],
+   "mid_scale_diff": 0.1144,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.023,
+    0.068,
+    0.1071
+   ],
+   "se_by_K": [
+    0.0018,
+    0.0023,
+    0.0015
+   ],
+   "mid_scale_diff": 0.068,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.091,
+    0.2995,
+    0.4879
+   ],
+   "se_by_K": [
+    0.0052,
+    0.0103,
+    0.0054
+   ],
+   "mid_scale_diff": 0.2995,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0424,
+    0.1289,
+    0.1687
+   ],
+   "se_by_K": [
+    0.0025,
+    0.0045,
+    0.0028
+   ],
+   "mid_scale_diff": 0.1289,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0241,
+    -0.1104,
+    -0.1653
+   ],
+   "se_by_K": [
+    0.0037,
+    0.0069,
+    0.007
+   ],
+   "mid_scale_diff": -0.1104,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0068,
+    -0.0233,
+    0.0648
+   ],
+   "se_by_K": [
+    0.0018,
+    0.0023,
+    0.0044
+   ],
+   "mid_scale_diff": -0.0233,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0248,
+    0.0747,
+    0.2518
+   ],
+   "se_by_K": [
+    0.0032,
+    0.0043,
+    0.0076
+   ],
+   "mid_scale_diff": 0.0747,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0125,
+    0.0376,
+    0.1265
+   ],
+   "se_by_K": [
+    0.0016,
+    0.0022,
+    0.0041
+   ],
+   "mid_scale_diff": 0.0376,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.25 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0489,
+    0.1851,
+    0.4171
+   ],
+   "se_by_K": [
+    0.0039,
+    0.0087,
+    0.0069
+   ],
+   "mid_scale_diff": 0.1851,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b0.25 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0194,
+    0.0609,
+    0.0617
+   ],
+   "se_by_K": [
+    0.0019,
+    0.003,
+    0.0023
+   ],
+   "mid_scale_diff": 0.0609,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0089,
+    0.0374,
+    0.0173
+   ],
+   "se_by_K": [
+    0.0029,
+    0.0033,
+    0.0015
+   ],
+   "mid_scale_diff": 0.0374,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0065,
+    0.0366,
+    0.0836
+   ],
+   "se_by_K": [
+    0.0014,
+    0.0017,
+    0.0009
+   ],
+   "mid_scale_diff": 0.0366,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0529,
+    0.2691,
+    0.2713
+   ],
+   "se_by_K": [
+    0.0038,
+    0.0071,
+    0.0072
+   ],
+   "mid_scale_diff": 0.2691,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0268,
+    0.1347,
+    0.1354
+   ],
+   "se_by_K": [
+    0.002,
+    0.0037,
+    0.0036
+   ],
+   "mid_scale_diff": 0.1347,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0396,
+    0.1584,
+    0.0901
+   ],
+   "se_by_K": [
+    0.0034,
+    0.0047,
+    0.0035
+   ],
+   "mid_scale_diff": 0.1584,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0225,
+    0.1033,
+    0.1887
+   ],
+   "se_by_K": [
+    0.0018,
+    0.0028,
+    0.0017
+   ],
+   "mid_scale_diff": 0.1033,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0676,
+    0.3247,
+    0.5449
+   ],
+   "se_by_K": [
+    0.0037,
+    0.0091,
+    0.0032
+   ],
+   "mid_scale_diff": 0.3247,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.034,
+    0.1624,
+    0.2723
+   ],
+   "se_by_K": [
+    0.0019,
+    0.0047,
+    0.0024
+   ],
+   "mid_scale_diff": 0.1624,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.044,
+    0.2316,
+    0.2539
+   ],
+   "se_by_K": [
+    0.0034,
+    0.007,
+    0.0069
+   ],
+   "mid_scale_diff": 0.2316,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.5 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0202,
+    0.098,
+    0.0517
+   ],
+   "se_by_K": [
+    0.0017,
+    0.0031,
+    0.0037
+   ],
+   "mid_scale_diff": 0.098,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0306,
+    0.121,
+    0.0728
+   ],
+   "se_by_K": [
+    0.0026,
+    0.0035,
+    0.0029
+   ],
+   "mid_scale_diff": 0.121,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.016,
+    0.0666,
+    0.1051
+   ],
+   "se_by_K": [
+    0.0013,
+    0.0019,
+    0.0012
+   ],
+   "mid_scale_diff": 0.0666,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0587,
+    0.2873,
+    0.5275
+   ],
+   "se_by_K": [
+    0.0036,
+    0.0092,
+    0.0033
+   ],
+   "mid_scale_diff": 0.2873,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.5 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0275,
+    0.1258,
+    0.1887
+   ],
+   "se_by_K": [
+    0.0018,
+    0.0041,
+    0.0019
+   ],
+   "mid_scale_diff": 0.1258,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0134,
+    -0.1107,
+    -0.1811
+   ],
+   "se_by_K": [
+    0.0026,
+    0.0055,
+    0.0061
+   ],
+   "mid_scale_diff": -0.1107,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0042,
+    -0.0314,
+    0.0533
+   ],
+   "se_by_K": [
+    0.0012,
+    0.0018,
+    0.004
+   ],
+   "mid_scale_diff": -0.0314,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0147,
+    0.0556,
+    0.2736
+   ],
+   "se_by_K": [
+    0.0023,
+    0.0036,
+    0.0074
+   ],
+   "mid_scale_diff": 0.0556,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.5 zero board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0073,
+    0.0277,
+    0.137
+   ],
+   "se_by_K": [
+    0.0011,
+    0.0018,
+    0.0038
+   ],
+   "mid_scale_diff": 0.0277,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 1,
+   "g6n_informative": false
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.25 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.028,
+    0.1663,
+    0.4547
+   ],
+   "se_by_K": [
+    0.0026,
+    0.0078,
+    0.0043
+   ],
+   "mid_scale_diff": 0.1663,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "channel",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b0.25 hold board centre:none step0.0",
+   "b": "L16 b0.25 zero board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0115,
+    0.0591,
+    0.0836
+   ],
+   "se_by_K": [
+    0.0012,
+    0.0029,
+    0.0013
+   ],
+   "mid_scale_diff": 0.0591,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "grain",
+   "sealable": true,
+   "N": 2,
+   "a": "L8 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0123,
+    -0.0515,
+    -0.0423
+   ],
+   "se_by_K": [
+    0.009,
+    0.009,
+    0.003
+   ],
+   "mid_scale_diff": -0.0515,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "grain",
+   "sealable": true,
+   "N": 2,
+   "a": "L8 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0059,
+    -0.0254,
+    -0.0209
+   ],
+   "se_by_K": [
+    0.0044,
+    0.0047,
+    0.0016
+   ],
+   "mid_scale_diff": -0.0254,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "grain",
+   "sealable": true,
+   "N": 4,
+   "a": "L8 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0022,
+    -0.0738,
+    -0.0409
+   ],
+   "se_by_K": [
+    0.007,
+    0.0068,
+    0.0024
+   ],
+   "mid_scale_diff": -0.0738,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "grain",
+   "sealable": true,
+   "N": 4,
+   "a": "L8 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.001,
+    -0.0369,
+    -0.0208
+   ],
+   "se_by_K": [
+    0.0035,
+    0.0034,
+    0.0013
+   ],
+   "mid_scale_diff": -0.0369,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "grain",
+   "sealable": true,
+   "N": 8,
+   "a": "L8 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.002,
+    -0.0922,
+    -0.0392
+   ],
+   "se_by_K": [
+    0.0053,
+    0.0064,
+    0.0015
+   ],
+   "mid_scale_diff": -0.0922,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "grain",
+   "sealable": true,
+   "N": 8,
+   "a": "L8 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0011,
+    -0.0464,
+    -0.0197
+   ],
+   "se_by_K": [
+    0.0027,
+    0.0032,
+    0.0008
+   ],
+   "mid_scale_diff": -0.0464,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "grain",
+   "sealable": true,
+   "N": 16,
+   "a": "L8 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold board centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    0.0263,
+    -0.1173,
+    -0.0402
+   ],
+   "se_by_K": [
+    0.003,
+    0.0054,
+    0.0011
+   ],
+   "mid_scale_diff": -0.1173,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "grain",
+   "sealable": true,
+   "N": 16,
+   "a": "L8 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold board centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0129,
+    -0.0586,
+    -0.0204
+   ],
+   "se_by_K": [
+    0.0015,
+    0.0027,
+    0.0006
+   ],
+   "mid_scale_diff": -0.0586,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:reactive step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    0.1176,
+    0.0563,
+    0.0055
+   ],
+   "se_by_K": [
+    0.0122,
+    0.0074,
+    0.0047
+   ],
+   "mid_scale_diff": 0.0563,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:reactive step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.1157,
+    0.1345,
+    0.1592
+   ],
+   "se_by_K": [
+    0.0093,
+    0.0076,
+    0.0079
+   ],
+   "mid_scale_diff": 0.1345,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0126,
+    -0.0355,
+    -0.0154
+   ],
+   "se_by_K": [
+    0.0083,
+    0.0047,
+    0.0028
+   ],
+   "mid_scale_diff": -0.0355,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0091,
+    -0.0245,
+    -0.0072
+   ],
+   "se_by_K": [
+    0.006,
+    0.0034,
+    0.0017
+   ],
+   "mid_scale_diff": -0.0245,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    0.0326,
+    0.0109,
+    -0.0002
+   ],
+   "se_by_K": [
+    0.0083,
+    0.0051,
+    0.0031
+   ],
+   "mid_scale_diff": 0.0109,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0528,
+    0.0798,
+    0.1234
+   ],
+   "se_by_K": [
+    0.0063,
+    0.0051,
+    0.0058
+   ],
+   "mid_scale_diff": 0.0798,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.1302,
+    -0.0917,
+    -0.021
+   ],
+   "se_by_K": [
+    0.0161,
+    0.0074,
+    0.0041
+   ],
+   "mid_scale_diff": -0.0917,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.1248,
+    -0.159,
+    -0.1664
+   ],
+   "se_by_K": [
+    0.0124,
+    0.0078,
+    0.0073
+   ],
+   "mid_scale_diff": -0.159,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0849,
+    -0.0454,
+    -0.0057
+   ],
+   "se_by_K": [
+    0.0098,
+    0.0055,
+    0.003
+   ],
+   "mid_scale_diff": -0.0454,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0629,
+    -0.0547,
+    -0.0358
+   ],
+   "se_by_K": [
+    0.0064,
+    0.0038,
+    0.0025
+   ],
+   "mid_scale_diff": -0.0547,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:pace step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    0.0452,
+    0.0463,
+    0.0153
+   ],
+   "se_by_K": [
+    0.0104,
+    0.0049,
+    0.0023
+   ],
+   "mid_scale_diff": 0.0463,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:pace step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0618,
+    0.1042,
+    0.1306
+   ],
+   "se_by_K": [
+    0.0085,
+    0.0053,
+    0.0052
+   ],
+   "mid_scale_diff": 0.1042,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:reactive step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    0.089,
+    0.0399,
+    0.0082
+   ],
+   "se_by_K": [
+    0.0082,
+    0.0063,
+    0.003
+   ],
+   "mid_scale_diff": 0.0399,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:reactive step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0893,
+    0.1197,
+    0.1595
+   ],
+   "se_by_K": [
+    0.0062,
+    0.0064,
+    0.0054
+   ],
+   "mid_scale_diff": 0.1197,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0618,
+    -0.0536,
+    -0.0131
+   ],
+   "se_by_K": [
+    0.0051,
+    0.0041,
+    0.0023
+   ],
+   "mid_scale_diff": -0.0536,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0427,
+    -0.0371,
+    -0.0069
+   ],
+   "se_by_K": [
+    0.0037,
+    0.0029,
+    0.0016
+   ],
+   "mid_scale_diff": -0.0371,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    0.0154,
+    -0.0008,
+    0.0013
+   ],
+   "se_by_K": [
+    0.0057,
+    0.0056,
+    0.0027
+   ],
+   "mid_scale_diff": -0.0008,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0371,
+    0.0691,
+    0.1232
+   ],
+   "se_by_K": [
+    0.004,
+    0.0052,
+    0.0044
+   ],
+   "mid_scale_diff": 0.0691,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.1508,
+    -0.0935,
+    -0.0213
+   ],
+   "se_by_K": [
+    0.01,
+    0.0051,
+    0.0029
+   ],
+   "mid_scale_diff": -0.0935,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.132,
+    -0.1568,
+    -0.1664
+   ],
+   "se_by_K": [
+    0.0077,
+    0.0055,
+    0.0049
+   ],
+   "mid_scale_diff": -0.1568,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0735,
+    -0.0406,
+    -0.0069
+   ],
+   "se_by_K": [
+    0.0068,
+    0.0032,
+    0.0017
+   ],
+   "mid_scale_diff": -0.0406,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0522,
+    -0.0506,
+    -0.0363
+   ],
+   "se_by_K": [
+    0.0045,
+    0.0024,
+    0.0013
+   ],
+   "mid_scale_diff": -0.0506,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:pace step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    0.0773,
+    0.0528,
+    0.0144
+   ],
+   "se_by_K": [
+    0.0065,
+    0.0046,
+    0.0021
+   ],
+   "mid_scale_diff": 0.0528,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:pace step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0798,
+    0.1062,
+    0.1301
+   ],
+   "se_by_K": [
+    0.005,
+    0.0044,
+    0.0039
+   ],
+   "mid_scale_diff": 0.1062,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:reactive step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    0.0398,
+    0.0328,
+    0.0134
+   ],
+   "se_by_K": [
+    0.0068,
+    0.0067,
+    0.0023
+   ],
+   "mid_scale_diff": 0.0328,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:reactive step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0516,
+    0.1098,
+    0.165
+   ],
+   "se_by_K": [
+    0.0048,
+    0.0062,
+    0.0044
+   ],
+   "mid_scale_diff": 0.1098,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.1117,
+    -0.0723,
+    -0.0121
+   ],
+   "se_by_K": [
+    0.0044,
+    0.0039,
+    0.0017
+   ],
+   "mid_scale_diff": -0.0723,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0781,
+    -0.0503,
+    -0.0058
+   ],
+   "se_by_K": [
+    0.0032,
+    0.0028,
+    0.0013
+   ],
+   "mid_scale_diff": -0.0503,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0271,
+    -0.0127,
+    0.0044
+   ],
+   "se_by_K": [
+    0.0053,
+    0.005,
+    0.0019
+   ],
+   "mid_scale_diff": -0.0127,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0052,
+    0.0587,
+    0.1269
+   ],
+   "se_by_K": [
+    0.0036,
+    0.0046,
+    0.0035
+   ],
+   "mid_scale_diff": 0.0587,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.1515,
+    -0.1051,
+    -0.0255
+   ],
+   "se_by_K": [
+    0.008,
+    0.0053,
+    0.0023
+   ],
+   "mid_scale_diff": -0.1051,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.1297,
+    -0.1602,
+    -0.1708
+   ],
+   "se_by_K": [
+    0.006,
+    0.0052,
+    0.0042
+   ],
+   "mid_scale_diff": -0.1602,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0669,
+    -0.0455,
+    -0.009
+   ],
+   "se_by_K": [
+    0.0048,
+    0.0029,
+    0.0016
+   ],
+   "mid_scale_diff": -0.0455,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0464,
+    -0.0511,
+    -0.0381
+   ],
+   "se_by_K": [
+    0.0032,
+    0.0021,
+    0.0013
+   ],
+   "mid_scale_diff": -0.0511,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:pace step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    0.0846,
+    0.0596,
+    0.0165
+   ],
+   "se_by_K": [
+    0.0053,
+    0.0038,
+    0.0016
+   ],
+   "mid_scale_diff": 0.0596,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:pace step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0833,
+    0.109,
+    0.1326
+   ],
+   "se_by_K": [
+    0.0041,
+    0.0038,
+    0.0033
+   ],
+   "mid_scale_diff": 0.109,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:reactive step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0017,
+    0.0181,
+    0.0138
+   ],
+   "se_by_K": [
+    0.0043,
+    0.0056,
+    0.0013
+   ],
+   "mid_scale_diff": 0.0181,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:reactive step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0206,
+    0.0963,
+    0.1626
+   ],
+   "se_by_K": [
+    0.003,
+    0.0052,
+    0.0029
+   ],
+   "mid_scale_diff": 0.0963,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.1555,
+    -0.0838,
+    -0.0094
+   ],
+   "se_by_K": [
+    0.0033,
+    0.0043,
+    0.0009
+   ],
+   "mid_scale_diff": -0.0838,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.1082,
+    -0.0587,
+    -0.0045
+   ],
+   "se_by_K": [
+    0.0024,
+    0.003,
+    0.0008
+   ],
+   "mid_scale_diff": -0.0587,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0661,
+    -0.0271,
+    0.0072
+   ],
+   "se_by_K": [
+    0.0034,
+    0.0046,
+    0.0011
+   ],
+   "mid_scale_diff": -0.0271,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0237,
+    0.0461,
+    0.1261
+   ],
+   "se_by_K": [
+    0.0022,
+    0.0042,
+    0.0024
+   ],
+   "mid_scale_diff": 0.0461,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.1538,
+    -0.1019,
+    -0.0232
+   ],
+   "se_by_K": [
+    0.0053,
+    0.0034,
+    0.0012
+   ],
+   "mid_scale_diff": -0.1019,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.1288,
+    -0.1549,
+    -0.167
+   ],
+   "se_by_K": [
+    0.0039,
+    0.0035,
+    0.0026
+   ],
+   "mid_scale_diff": -0.1549,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    -0.0644,
+    -0.0452,
+    -0.0066
+   ],
+   "se_by_K": [
+    0.0034,
+    0.002,
+    0.0008
+   ],
+   "mid_scale_diff": -0.0452,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:reactive step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0443,
+    -0.0502,
+    -0.0364
+   ],
+   "se_by_K": [
+    0.0022,
+    0.0015,
+    0.0008
+   ],
+   "mid_scale_diff": -0.0502,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:pace step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "success",
+   "diff_by_K": [
+    0.0894,
+    0.0567,
+    0.0166
+   ],
+   "se_by_K": [
+    0.0034,
+    0.0023,
+    0.0011
+   ],
+   "mid_scale_diff": 0.0567,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "centre",
+   "sealable": true,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:pace step0.2",
+   "b": "L16 b1.0 hold board centre:pace_leaky step0.2",
+   "measure": "throughput",
+   "diff_by_K": [
+    0.0845,
+    0.1047,
+    0.1306
+   ],
+   "se_by_K": [
+    0.0026,
+    0.0025,
+    0.0021
+   ],
+   "mid_scale_diff": 0.1047,
+   "prediction": "a > b",
+   "direction": 1,
+   "sealed": true,
+   "naive": 0,
+   "g6n_informative": true
+  },
+  {
+   "family": "topology",
+   "sealable": false,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold ring centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    -0.1965,
+    -0.1875,
+    -0.0602
+   ],
+   "se_by_K": [
+    0.0087,
+    0.0113,
+    0.0081
+   ],
+   "mid_scale_diff": -0.1875,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "topology",
+   "sealable": false,
+   "N": 2,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold ring centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0984,
+    -0.0928,
+    -0.0301
+   ],
+   "se_by_K": [
+    0.0046,
+    0.006,
+    0.0038
+   ],
+   "mid_scale_diff": -0.0928,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "topology",
+   "sealable": false,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold ring centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    -0.1004,
+    -0.0918,
+    -0.0425
+   ],
+   "se_by_K": [
+    0.0048,
+    0.0058,
+    0.0045
+   ],
+   "mid_scale_diff": -0.0918,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "topology",
+   "sealable": false,
+   "N": 4,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold ring centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0498,
+    -0.046,
+    -0.0208
+   ],
+   "se_by_K": [
+    0.0025,
+    0.003,
+    0.0024
+   ],
+   "mid_scale_diff": -0.046,
+   "prediction": "a < b",
+   "direction": -1,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "topology",
+   "sealable": false,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold ring centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    -0.113,
+    -0.0547,
+    -0.0074
+   ],
+   "se_by_K": [
+    0.0037,
+    0.006,
+    0.0038
+   ],
+   "mid_scale_diff": -0.0547,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "topology",
+   "sealable": false,
+   "N": 8,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold ring centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.0564,
+    -0.0274,
+    -0.0036
+   ],
+   "se_by_K": [
+    0.002,
+    0.0031,
+    0.002
+   ],
+   "mid_scale_diff": -0.0274,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "topology",
+   "sealable": false,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold ring centre:none step0.0",
+   "measure": "success",
+   "diff_by_K": [
+    -0.1622,
+    -0.0496,
+    0.0579
+   ],
+   "se_by_K": [
+    0.0027,
+    0.006,
+    0.0043
+   ],
+   "mid_scale_diff": -0.0496,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  },
+  {
+   "family": "topology",
+   "sealable": false,
+   "N": 16,
+   "a": "L16 b1.0 hold board centre:none step0.0",
+   "b": "L16 b1.0 hold ring centre:none step0.0",
+   "measure": "throughput",
+   "diff_by_K": [
+    -0.081,
+    -0.0246,
+    0.029
+   ],
+   "se_by_K": [
+    0.0014,
+    0.003,
+    0.0023
+   ],
+   "mid_scale_diff": -0.0246,
+   "prediction": "no prediction (scale-dependent)",
+   "direction": 0,
+   "sealed": false,
+   "naive": 0,
+   "g6n_informative": false
+  }
+ ]
+}

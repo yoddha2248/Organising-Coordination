@@ -1,0 +1,47 @@
+{
+ "figure": 7,
+ "title": "A mosaic of held preferences",
+ "caption": "Left: members that hold their difference as a preferred side they can still leave keep about twice the difference locked as members with a fixed setting (1.23 against 0.62 rad at N 128, D 0.05; M1, every cell). Right: for a frozen mosaic, a coordinator with a body and a reflection keeps 0.85 of members locked where a centre that is the average of the members keeps 0.04 (M4). The recovery instrument (V) failed narrowly and is reported descriptively (Section 5).",
+ "numbers": {
+  "m1_swing": {
+   "value": 1.2315777939793278,
+   "source": "results/gates/M1.json",
+   "path": [
+    "rows",
+    0,
+    "swing_held"
+   ],
+   "fmt": "{:.2f}"
+  },
+  "m1_frozen": {
+   "value": 0.6193630677936446,
+   "source": "results/gates/M1.json",
+   "path": [
+    "rows",
+    0,
+    "frozen_held"
+   ],
+   "fmt": "{:.2f}"
+  },
+  "m4_two": {
+   "value": 0.8546875,
+   "source": "results/gates/M4.json",
+   "path": [
+    "rows",
+    0,
+    "two_part_locked"
+   ],
+   "fmt": "{:.2f}"
+  },
+  "m4_cen": {
+   "value": 0.0359375,
+   "source": "results/gates/M4.json",
+   "path": [
+    "rows",
+    0,
+    "centroid_locked"
+   ],
+   "fmt": "{:.2f}"
+  }
+ }
+}

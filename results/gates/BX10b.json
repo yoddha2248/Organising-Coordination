@@ -1,0 +1,11 @@
+{
+ "gate": "BX10b",
+ "pass": true,
+ "n_possible": 881,
+ "max_pace_err": 0.013790628559108065,
+ "mean_pace_err": 0.002170696589137073,
+ "max_leak0_pace_dev": 0.005044416666666551,
+ "commit": "09c9244",
+ "protocol": "docs/studies/bridge/PREREG_BX7.md (S21)",
+ "summary": "m > 2: |pace \u2212 \u03a9*| max 0.0138, mean 0.0022 over 881 cells (tol 0.02); leak 0: max |pace \u2212 \u03a9| 0.0050 over 288 cells (tol 0.01)"
+}

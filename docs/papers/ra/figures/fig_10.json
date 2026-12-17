@@ -1,0 +1,25 @@
+{
+ "figure": 10,
+ "title": "Errors of time, not errors of value",
+ "caption": "Left: the coordinator rule on a robust cell holds as often under coarse, noisy and biased reports as on a perfect channel (BF1a). Middle: for every rule with a coordinator of its own, the share of runs holding falls with the age of the information (BX9b; for the coordinator cell ρ -0.94, BF1b); the emergent mosaic is untouched by delay shared across the team, which is why BX9b failed as sealed. Right: where order emerges among the members, a late board everyone reads at once beats uneven private views of the same mean age (difference +0.42 at mean age 2; BF2a); for teams with a coordinator of their own it gives no advantage (6/6 cells, reported).",
+ "numbers": {
+  "bf2_diff_2": {
+   "value": 0.4154296875,
+   "source": "results/gates/BF2a.json",
+   "path": [
+    "rows",
+    1,
+    "diff"
+   ],
+   "fmt": "{:+.2f}"
+  },
+  "bf1b_rho": {
+   "value": -0.9382175594436472,
+   "source": "results/gates/BF1b.json",
+   "path": [
+    "rho"
+   ],
+   "fmt": "{:.2f}"
+  }
+ }
+}

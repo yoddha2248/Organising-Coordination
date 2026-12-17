@@ -1,0 +1,243 @@
+gates:
+- id: BF1a
+  criterion: 'quantize 8, noise 0.6, bias 0.6: locked ≥ ideal − 2 and OCI CI lower
+    > 0.05, 3 of 3'
+  seal: S28
+- id: BF1b
+  criterion: score ≥ 0.8 at every age, or Spearman(age, score) ≤ −0.7
+  seal: S28
+- id: BF2a
+  criterion: 'M1, Δ 1 and 2: paired CI of shared − async locked fraction above 0 (BF2b
+    embodied centres reported)'
+  seal: S28
+- id: BF5a
+  criterion: 'per rule and budget: score ≥ 0.8 throughout, or Spearman(interval, score)
+    ≤ −0.7'
+  seal: S28
+- id: BF5b
+  criterion: per budget, in ≥ 2 of 3 rules, most frequent arm ≥ rarest + 0.2
+  seal: S28
+- id: BX1
+  criterion: Z1 and Z3 as sealed in CE3, in every condition (base, 8 firms, n 1024,
+    sparse, first order, combined)
+  seal: S25
+- id: BX10a
+  criterion: 'classified cells (Δ ≥ 0.05; m = R(K + G)/Δ < 1 or > 2): ≥ 90% agree
+    (m < 1: slip > 0.03; m > 2: slip ≤ 0.02)'
+  seal: S21
+- id: BX10b
+  criterion: 'm > 2: |team pace − (Ω − KΔ/(K + G))| ≤ 0.02 in every cell; leak 0:
+    |team pace − Ω| ≤ 0.01 in every cell'
+  seal: S21
+- id: BX2
+  criterion: Z4 as sealed in CE3, in every condition
+  seal: S25
+- id: BX3
+  criterion: M1 (every D) and M4 as sealed in DM1, in every condition (base, n 1024,
+    sparse, first order, combined); failures attributed only where base passes
+  seal: S25
+- id: BX4a
+  criterion: imbalance ranks with ρ = β_c·tempo/(γK), Spearman ≥ 0.8 pooled; equal
+    ρ by different routes within 0.05
+  seal: S26
+- id: BX4b
+  criterion: 'β_c 0 and γ ×8: balance 0.5 ± 0.1, locked ≥ 0.9 in every (b, D) cell'
+  seal: S26
+- id: BX5
+  criterion: ≥ 90% of seeds return within 200 tu to a two-place structure (≥ 90% no
+    slip, place share ≥ 0.9 × pre-scramble), all arms and cells
+  seal: S26
+- id: BX6a
+  criterion: 'Δ 0.1, q 0.25/0.5: K_c·(1−q)/K_c(ideal) in [0.85, 1.15] at every tempo
+    and N'
+  seal: S19
+- id: BX6b
+  criterion: '(i) tempo 0: every hold K_c ≤ 1.05 ideal; (ii) tempo 0.5/1 pooled: Spearman(tempo·age,
+    K_c) ≥ 0.9 and every point within 10% of the isotonic fit'
+  seal: S19
+- id: BX6c
+  criterion: 'q 0.5, Δ 0.1: CI of K_c(hold) − K_c(zero) below 0 at every tempo and
+    N'
+  seal: S19
+- id: BX7a
+  criterion: 'every N 128/256 and L 4/8/16/32: K(r 0.3) / (2/(π g0) + 2π p0(1−p0)/L)
+    in [0.85, 1.15]; K(r 0.3) strictly decreasing in L'
+  seal: S20
+- id: BX7b
+  criterion: 'tempo step +0.2/+0.3, K 0.3/0.5: (i) success above both reactive centres
+    (paired bootstrap CI > 0); (ii) pace within 0.02 of the board''s; (iii) success
+    falls with leak 0 > 0.005 > 0.02'
+  seal: S20
+- id: BX7c
+  criterion: Spearman(r_B(loc), handoff success) ≥ 0.8 pooled and within board and
+    ring, over b 1/0.3/0.1 and K
+  seal: S20
+- id: BX8
+  criterion: 'the BX.5a direction table (S23) and later the BX.5b α_B table are each
+    sealed before any Tier B run of the cells they predict: seal verifies, sealing
+    commit is an ancestor of HEAD, no Tier B study result exists'
+  seal: S23
+- id: BX9a
+  criterion: 'coarse, noisy, biased reports at the moderate level: ≥ 14 of 15 rule
+    contrasts hold as sealed'
+  seal: S24
+- id: BX9b
+  criterion: 'per rule, holding score falls with information age over rounds/drop/delay/stale
+    views: Spearman ≤ −0.7 (or the score stays ≥ 0.8)'
+  seal: S24
+- id: G1
+  criterion: Exponent of output/N vs N > 0 for N in 16–256 above some K, 95% CI excludes
+    0; random-phase surrogate shows none (output = N²⟨r²⟩, D28; protocol S9)
+  seal: S1
+- id: G1r
+  criterion: 'Some K: α CI lower > 0, α ≥ 0.5, and the cross-run surrogate α CI includes
+    0'
+  seal: S10
+- id: G2
+  criterion: K_c increases monotonically with σ_ω across ≥ 5 values (K_c = α crossing
+    0.5; protocol S11)
+  seal: S1
+- id: G2c
+  criterion: 'σ 0.5, costs 0.02 and 0.1: robust solo, bounded and unbounded K each;
+    higher cost does not lower the threshold'
+  seal: S11
+- id: G2cF
+  criterion: As G2c at σ 0.5 with seeds 300–319
+  seal: S12
+- id: G2e
+  criterion: Susceptibility and decorrelation time peak within [0.8, 1.25] K_c, are
+    ≥ 2× baseline at 0.8 K_c, and rise steadily to the peak
+  seal: S11
+- id: G2eF
+  criterion: As G2e with K_c fixed at 1.174, early point K = 0.93, seeds 400–419
+  seal: S12
+- id: G4
+  criterion: Modular topology reaches convex returns with cluster-size HHI ≤ 0.25
+    vs star/all-to-all at matched edges
+  seal: S1
+- id: G4c
+  criterion: 'N = 256: a rhythm-tracking coordinator cell with λ ≤ 0.3 locks firms
+    (≥ 8/10) with OCI ≥ 0.1, CI lower > 0.05'
+  seal: S14
+- id: G4m
+  criterion: For K ≥ 1.5, median HHI crosses 0.25 at λ* inside the grid; λ*(128) within
+    one grid step of λ*(256)
+  seal: S13
+- id: G4n
+  criterion: A G4-qualifying modular config beats disconnected modules (λ = 0) on
+    gross output at N = 256, paired CI > 0, Bonferroni over qualifying configs
+  seal: S13
+- id: G4o
+  criterion: Where both lock, OCI(coordinator) − OCI(peers) CI > 0 in ≥ half the cells,
+    < 0 in none
+  seal: S14
+- id: G4r
+  criterion: Where the rhythm-tracking coordinator locks firms, the phase-only one
+    locks ≤ 2/10
+  seal: S14
+- id: G4s
+  criterion: At λ*'s neighbours, HHI of modular vs random graph at matched links differs
+    (paired CI excludes 0) for every K ≥ 1.5
+  seal: S13
+- id: G4w
+  criterion: Largest firm-tempo spread the coordinator locks is non-decreasing in
+    λ and higher at 0.5 than 0.05
+  seal: S14
+- id: M1
+  criterion: 'Centroid: largest rms offset held (locked ≥ 0.9) larger for swinging
+    at every D, N'
+  seal: S18
+- id: M2
+  criterion: A cell with ≥ 4 crossings and preference ≥ 0.65 (CI > 0.5); τ 0 control
+    includes 0.5
+  seal: S18
+- id: M4
+  criterion: 'Frozen s 1.2, D 0/0.05: locked ≥ 0.8 two-part, ≤ 0.4 centroid'
+  seal: S18
+- id: M5
+  criterion: 'Centroid swinging cells (τ 0.1): |r − 1/b| ≤ 0.06'
+  seal: S18
+- id: PL12a
+  criterion: 'cost 0.1: some K in 1.0–1.375 (step 0.0625) bounded with robustness
+    ≥ 0.90, 40 seeds'
+  seal: S29
+- id: PL12b
+  criterion: 'reported: robust bounded K range and width per cost on the fine grid'
+  seal: S29
+- id: PL9a
+  criterion: bounded with robustness ≥ 0.90 at K 1.0 (cost 0.02) and K 1.125 (cost
+    0.1), 40 seeds
+  seal: S27
+- id: PL9b
+  criterion: robust solo, bounded and unbounded K at each cost; first unbounded K
+    not lower at the higher cost
+  seal: S27
+- id: V
+  criterion: 'Structured cells: recovery resolves in ≥ 90% of seeds'
+  seal: S18
+- id: X1
+  criterion: Hub member vs physical hub max |Δr| < 0.02 (dt 0.002); Rhythm member
+    vs T3b < 1e-9
+  seal: S15
+- id: X2
+  criterion: 'Stationary: P, VL ≤ 2/10 locked; H, H10, HP, HO, VC, V, V10 ≥ 8/10;
+    HO vs H within 1 seed in every regime'
+  seal: S15
+- id: X3
+  criterion: 'Leaky arms × regimes: closed form (leak × tempo < gain) agrees with
+    lock in ≥ 90% of cells'
+  seal: S15
+- id: X4
+  criterion: 'Stationary imposition: H, H10 > V, VC, HP; H0 > H (paired CIs)'
+  seal: S15
+- id: X4F
+  criterion: Drag H, H10 > HP; HP jitter within 25% of H; V, V10 jitter < H (paired
+    CIs)
+  seal: S16
+- id: X5
+  criterion: 'Step: Spearman ρ(r dip, gain) ≥ 0.7 over memory arms; H dip shallower
+    than V (paired CI)'
+  seal: S15
+- id: X6
+  criterion: 'Locked memory arms: OCI within 0.05 of their median in every regime'
+  seal: S15
+- id: X6F
+  criterion: 'Locked cells: ρ(lag fraction, OCI) ≥ 0.6; arms with lag < 0.02 at a
+    tempo agree within 0.05'
+  seal: S16
+- id: Y1
+  criterion: 'Held targets: SR tempo shift < HB (paired CI); per γ, shift ratio within
+    30% of G r/(G r + γ)'
+  seal: S16
+- id: Y2
+  criterion: Wall of every SR arm > HB's; non-decreasing in γ, SR100 > SR25
+  seal: S16
+- id: Y3
+  criterion: Friction arms return in ≥ 9/10 seeds at every target
+  seal: S16
+- id: Y4
+  criterion: 'dw 0 imposition: S0 > HB, SP > HB, HB > SR (paired CIs)'
+  seal: S16
+- id: Y5
+  criterion: 'δ 0.1, 0.3: SR tempo shift and imposition < V10 (paired CIs)'
+  seal: S16
+- id: Y6
+  criterion: 'HB0, SR0: of ruptured seeds (≥ 5), ≤ 10% return'
+  seal: S16
+- id: Z1
+  criterion: A top κ locks with OCI > flat (paired CI) and y_c ≥ 0.95 flat
+  seal: S17
+- id: Z2
+  criterion: 'Where top and peer both lock: OCI(top) > OCI(peer) (paired CI)'
+  seal: S17
+- id: Z3
+  criterion: 'κ 2, 4, aligned/reversed: median |role shift − assigned| ≤ 0.3 rad;
+    y_c within 5% across role sets'
+  seal: S17
+- id: Z4
+  criterion: Other firms stay locked; contagion top < flat (paired CI) at κ 1, 2
+  seal: S17
+- id: Z5
+  criterion: 'Held: top transmits less agenda than flat; lost: firms keep coherence
+    under a top, lose it under flat'
+  seal: S17

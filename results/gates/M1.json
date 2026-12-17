@@ -1,0 +1,51 @@
+{
+ "gate": "M1",
+ "pass": true,
+ "rows": [
+  {
+   "N": 128,
+   "D": 0.05,
+   "frozen_held": 0.6193630677936446,
+   "swing_held": 1.2315777939793278,
+   "ok": true
+  },
+  {
+   "N": 128,
+   "D": 0.15,
+   "frozen_held": 0.5187891930201625,
+   "swing_held": 1.2329179500248624,
+   "ok": true
+  },
+  {
+   "N": 128,
+   "D": 0.3,
+   "frozen_held": 0.559921489888785,
+   "swing_held": 1.160705316289546,
+   "ok": true
+  },
+  {
+   "N": 256,
+   "D": 0.05,
+   "frozen_held": 0.5898808974143176,
+   "swing_held": 1.2318850752513995,
+   "ok": true
+  },
+  {
+   "N": 256,
+   "D": 0.15,
+   "frozen_held": 0.5147737222092688,
+   "swing_held": 1.2331963338832135,
+   "ok": true
+  },
+  {
+   "N": 256,
+   "D": 0.3,
+   "frozen_held": 0.5585271601976836,
+   "swing_held": 1.2308861421646893,
+   "ok": true
+  }
+ ],
+ "commit": "ce6785e",
+ "protocol": "docs/studies/mosaic/PREREG_DM1.md (S18)",
+ "summary": "N 128 D 0.05: swinging holds 1.23 rad, frozen 0.62; N 128 D 0.15: swinging holds 1.23 rad, frozen 0.52; N 128 D 0.3: swinging holds 1.16 rad, frozen 0.56; N 256 D 0.05: swinging holds 1.23 rad, frozen 0.59; N 256 D 0.15: swinging holds 1.23 rad, frozen 0.51; N 256 D 0.3: swinging holds 1.23 rad, frozen 0.56"
+}

@@ -1,0 +1,12 @@
+# P3.1 parameters, sealed as S13 (D41) with PREREG_P3_1.md.
+substrate: {beta: 1.0, freq_sampling: random, dt: 0.01, run_tu: 1000, window: [500, 1000], record_tu: 1.0}
+grid: {sigma: 0.5, K: [1.0, 1.5, 2.0, 3.0, 4.0], N: [16, 32, 64, 128, 256], seeds: [500, 509]}
+modular: {m: 4, d_out: 2, lambda: [0.0, 0.02, 0.05, 0.1, 0.2, 0.4]}
+topologies: [all_to_all, star, modular_lambda, random_matched]   # random_matched: same link count as modular_lambda at each (N, K, lambda, seed)
+clusters: {freq_tol: 0.01}
+costs: [0.02, 0.1]
+bootstrap: {draws: 2000, level: 0.95}
+G4: {hhi_max: 0.25, at_N: 256, alpha_ci_lower_gt: 0.0}
+G4n: {at_N: 256, family_level: 0.95, correction: bonferroni_over_G4_qualifying}
+G4m: {K_min: 1.5, hhi_cross: 0.25, N_compare: [128, 256], max_grid_steps_apart: 1}
+G4s: {at_N: 256, level: 0.95}

@@ -1,0 +1,63 @@
+{
+ "gate": "G4r",
+ "pass": true,
+ "rows": [
+  {
+   "delta": 0.0,
+   "lam": 0.2,
+   "T3b": 10,
+   "T3a": 0
+  },
+  {
+   "delta": 0.0,
+   "lam": 0.3,
+   "T3b": 10,
+   "T3a": 0
+  },
+  {
+   "delta": 0.0,
+   "lam": 0.5,
+   "T3b": 10,
+   "T3a": 0
+  },
+  {
+   "delta": 0.1,
+   "lam": 0.2,
+   "T3b": 8,
+   "T3a": 0
+  },
+  {
+   "delta": 0.1,
+   "lam": 0.3,
+   "T3b": 10,
+   "T3a": 0
+  },
+  {
+   "delta": 0.1,
+   "lam": 0.5,
+   "T3b": 10,
+   "T3a": 0
+  },
+  {
+   "delta": 0.2,
+   "lam": 0.3,
+   "T3b": 9,
+   "T3a": 0
+  },
+  {
+   "delta": 0.2,
+   "lam": 0.5,
+   "T3b": 10,
+   "T3a": 0
+  },
+  {
+   "delta": 0.4,
+   "lam": 0.5,
+   "T3b": 9,
+   "T3a": 0
+  }
+ ],
+ "commit": "484ad79",
+ "protocol": "docs/prereg/PREREG_P3_2.md (S14)",
+ "summary": "9 cells where the rhythm-tracking coordinator locks; phase-only locked at most 0 of 10 there"
+}

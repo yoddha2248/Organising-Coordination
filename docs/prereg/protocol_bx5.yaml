@@ -1,0 +1,32 @@
+# BX.5a protocol (sealed with PREREG_BX5.md as S22; D86). Model: src/mct/discrete.py. Output: the prediction table, sealed as S23.
+model: {p0: 0.5, gamma: 0.05, lo: 0.05, hi: 0.95}
+seeds: [1100, 1199]
+N: [2, 4, 8, 16]
+K_scales: [0.15, 0.3, 0.6]
+rounds: 4000
+window: [2000, 4000]
+step_round: 1000
+ready_rule: "ready = round(L / 8)"
+base: {L: 16, b: 1.0, topology: board, semantics: hold, centre: none, step: 0.0}
+families:
+  channel:
+    sealable: true
+    cells: [{b: 1.0, semantics: hold}, {b: 0.5, semantics: hold}, {b: 0.5, semantics: zero}, {b: 0.25, semantics: hold}, {b: 0.25, semantics: zero}]
+  grain:
+    sealable: true
+    cells: [{L: 8}, {L: 16}]
+  centre:
+    sealable: true
+    cells: [{step: 0.2, centre: none}, {step: 0.2, centre: reactive}, {step: 0.2, centre: pace}, {step: 0.2, centre: pace_leaky}]
+  topology:
+    sealable: false
+    cells: [{topology: board}, {topology: ring}]
+centres:
+  reactive: {K_P: 0.05, K_I: 0.0, leak: 0.0}
+  pace: {K_P: 0.05, K_I: 0.002, leak: 0.0}
+  pace_leaky: {K_P: 0.05, K_I: 0.002, leak: 0.01}
+measures: [success, throughput]
+reported_measures: [r_loc]
+rule: "a direction is sealed if, at that N, the paired difference over seeds exceeds 2 SE in the same sign at every K scale"
+naive: "channel-only ranking: higher b better; equal b (semantics, grain, centre, topology) gives no naive prediction"
+BX8: "the prediction table (S23) is sealed before any Tier B run of the cells it predicts; Tier B runners verify S23"

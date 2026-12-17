@@ -1,0 +1,46 @@
+{
+ "gate": "X2",
+ "pass": true,
+ "locks": {
+  "H": 10,
+  "H10": 10,
+  "HP": 10,
+  "HO": 10,
+  "VC": 10,
+  "V": 10,
+  "V10": 10
+ },
+ "nolock": {
+  "P": 0,
+  "VL": 0
+ },
+ "ho_vs_h": {
+  "stationary": [
+   10,
+   10
+  ],
+  "fast": [
+   10,
+   10
+  ],
+  "weak": [
+   4,
+   4
+  ],
+  "small": [
+   7,
+   7
+  ],
+  "step": [
+   10,
+   10
+  ],
+  "ramp": [
+   10,
+   10
+  ]
+ },
+ "commit": "c42cae7",
+ "protocol": "docs/studies/centre/PREREG_CE1.md (S15)",
+ "summary": "stationary locked: {'H': 10, 'H10': 10, 'HP': 10, 'HO': 10, 'VC': 10, 'V': 10, 'V10': 10}; no-memory/leaky: {'P': 0, 'VL': 0}; HO vs H by regime: {'stationary': (10, 10), 'fast': (10, 10), 'weak': (4, 4), 'small': (7, 7), 'step': (10, 10), 'ramp': (10, 10)}"
+}

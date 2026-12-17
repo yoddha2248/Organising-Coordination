@@ -1,0 +1,18 @@
+# BX.6 rule-robustness battery (sealed with PREREG_BX6.md as S24; D88). Code: src/mct/imperfect.py, scripts/bx6_lib.py.
+seeds: [1200, 1209]
+contrasts: [G4c, X3, Z1, Z4, M1]
+round_tu: 0.5
+bias_frac: 0.25
+imperfections:              # mild, moderate (gated), severe
+  quantize: [16, 8, 4]
+  noise: [0.3, 0.6, 1.0]
+  bias: [0.3, 0.6, 1.0]
+  drop: [0.25, 0.5, 0.75]
+  delay: [0.5, 1.0, 2.0]
+  async: [0.5, 1.0, 2.0]
+clean: [ideal, sampled]     # reported, not gated
+value_kinds: [quantize, noise, bias]
+time_kinds: [drop, delay, async]
+BX9a: {min_held: 14}        # of 15 value contrasts at the moderate level (>= 90%)
+BX9b: {rho_max: -0.7, holds_min: 0.8}   # per rule: if the holding score stays >= 0.8 at every age the rule holds throughout; otherwise Spearman(mean age, score) <= -0.7, over ideal (age 0), sampled and all time levels
+mean_age: {ideal: 0.0, sampled: 0.25, drop: "0.25 + 0.5 q/(1 - q)", delay: "tau + 0.25", async: "Delta"}

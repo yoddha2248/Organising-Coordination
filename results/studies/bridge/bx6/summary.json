@@ -1,0 +1,1004 @@
+{
+ "cells": [
+  {
+   "contrast": "G4c",
+   "kind": "ideal",
+   "level": 0.0,
+   "severity": "clean",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.075 [0.050, 0.100]",
+   "score": 1.0,
+   "age": 0.0
+  },
+  {
+   "contrast": "G4c",
+   "kind": "quantize",
+   "level": 16,
+   "severity": "mild",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.076 [0.053, 0.101]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "G4c",
+   "kind": "quantize",
+   "level": 4,
+   "severity": "severe",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.075 [0.052, 0.100]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "G4c",
+   "kind": "noise",
+   "level": 0.6,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.076 [0.052, 0.100]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "G4c",
+   "kind": "bias",
+   "level": 0.3,
+   "severity": "mild",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.075 [0.050, 0.103]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "G4c",
+   "kind": "bias",
+   "level": 1.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.084 [0.056, 0.114]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "G4c",
+   "kind": "drop",
+   "level": 0.5,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.088 [0.053, 0.127]",
+   "score": 1.0,
+   "age": 0.75
+  },
+  {
+   "contrast": "G4c",
+   "kind": "delay",
+   "level": 0.5,
+   "severity": "mild",
+   "pass": false,
+   "summary": "locked 9/10, OCI 0.089 [0.053, 0.129]",
+   "score": 0.9,
+   "age": 0.75
+  },
+  {
+   "contrast": "G4c",
+   "kind": "delay",
+   "level": 2.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "locked 1/10, OCI 0.175 [0.131, 0.225]",
+   "score": 0.1,
+   "age": 2.25
+  },
+  {
+   "contrast": "G4c",
+   "kind": "async",
+   "level": 1.0,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "locked 8/10, OCI 0.136 [0.098, 0.176]",
+   "score": 0.8,
+   "age": 1.0
+  },
+  {
+   "contrast": "X3",
+   "kind": "ideal",
+   "level": 0.0,
+   "severity": "clean",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": 0.0
+  },
+  {
+   "contrast": "X3",
+   "kind": "quantize",
+   "level": 16,
+   "severity": "mild",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "X3",
+   "kind": "quantize",
+   "level": 4,
+   "severity": "severe",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "X3",
+   "kind": "noise",
+   "level": 0.6,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "X3",
+   "kind": "bias",
+   "level": 0.3,
+   "severity": "mild",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "X3",
+   "kind": "bias",
+   "level": 1.0,
+   "severity": "severe",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "X3",
+   "kind": "drop",
+   "level": 0.5,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "H locked 9/10, VL locked 0/10",
+   "score": 0.9,
+   "age": 0.75
+  },
+  {
+   "contrast": "X3",
+   "kind": "delay",
+   "level": 0.5,
+   "severity": "mild",
+   "pass": true,
+   "summary": "H locked 9/10, VL locked 0/10",
+   "score": 0.9,
+   "age": 0.75
+  },
+  {
+   "contrast": "X3",
+   "kind": "delay",
+   "level": 2.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "H locked 0/10, VL locked 0/10",
+   "score": 0.0,
+   "age": 2.25
+  },
+  {
+   "contrast": "X3",
+   "kind": "async",
+   "level": 1.0,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "H locked 4/10, VL locked 0/10",
+   "score": 0.4,
+   "age": 1.0
+  },
+  {
+   "contrast": "M1",
+   "kind": "ideal",
+   "level": 0.0,
+   "severity": "clean",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.23 rad vs frozen 0.52 rad",
+   "score": 0.99921875,
+   "age": 0.0
+  },
+  {
+   "contrast": "M1",
+   "kind": "quantize",
+   "level": 16,
+   "severity": "mild",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.23 rad vs frozen 0.60 rad",
+   "score": 0.99453125,
+   "age": null
+  },
+  {
+   "contrast": "M1",
+   "kind": "quantize",
+   "level": 4,
+   "severity": "severe",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.21 rad vs frozen 0.53 rad",
+   "score": 0.98984375,
+   "age": null
+  },
+  {
+   "contrast": "M1",
+   "kind": "noise",
+   "level": 0.6,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.22 rad vs frozen 0.56 rad",
+   "score": 0.994140625,
+   "age": null
+  },
+  {
+   "contrast": "M1",
+   "kind": "bias",
+   "level": 0.3,
+   "severity": "mild",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.23 rad vs frozen 0.57 rad",
+   "score": 0.99296875,
+   "age": null
+  },
+  {
+   "contrast": "M1",
+   "kind": "bias",
+   "level": 1.0,
+   "severity": "severe",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.23 rad vs frozen 0.65 rad",
+   "score": 0.991796875,
+   "age": null
+  },
+  {
+   "contrast": "M1",
+   "kind": "drop",
+   "level": 0.5,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.22 rad vs frozen 0.61 rad",
+   "score": 0.996484375,
+   "age": 0.75
+  },
+  {
+   "contrast": "M1",
+   "kind": "delay",
+   "level": 0.5,
+   "severity": "mild",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.23 rad vs frozen 0.57 rad",
+   "score": 0.99765625,
+   "age": 0.75
+  },
+  {
+   "contrast": "M1",
+   "kind": "delay",
+   "level": 2.0,
+   "severity": "severe",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.28 rad vs frozen 0.61 rad",
+   "score": 0.999609375,
+   "age": 2.25
+  },
+  {
+   "contrast": "M1",
+   "kind": "async",
+   "level": 1.0,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 0.00 rad vs frozen 0.00 rad",
+   "score": 0.846875,
+   "age": 1.0
+  },
+  {
+   "contrast": "Z1",
+   "kind": "ideal",
+   "level": 0.0,
+   "severity": "clean",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.24 vs flat 0.10 (\u0394 CI [0.09, 0.19]), y_c ratio 1.003",
+   "score": 1.0,
+   "age": 0.0
+  },
+  {
+   "contrast": "Z4",
+   "kind": "ideal",
+   "level": 0.0,
+   "severity": "clean",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.084, top +0.061, top \u2212 flat CI [-0.030, -0.016]",
+   "score": 1.0,
+   "age": 0.0
+  },
+  {
+   "contrast": "Z1",
+   "kind": "quantize",
+   "level": 16,
+   "severity": "mild",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.24 vs flat 0.10 (\u0394 CI [0.09, 0.19]), y_c ratio 1.002",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z4",
+   "kind": "quantize",
+   "level": 16,
+   "severity": "mild",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.080, top +0.054, top \u2212 flat CI [-0.031, -0.020]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z1",
+   "kind": "quantize",
+   "level": 4,
+   "severity": "severe",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.23 vs flat 0.10 (\u0394 CI [0.08, 0.18]), y_c ratio 1.002",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z4",
+   "kind": "quantize",
+   "level": 4,
+   "severity": "severe",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.078, top +0.052, top \u2212 flat CI [-0.034, -0.018]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z1",
+   "kind": "noise",
+   "level": 0.6,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.22 vs flat 0.10 (\u0394 CI [0.07, 0.17]), y_c ratio 0.998",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z4",
+   "kind": "noise",
+   "level": 0.6,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.079, top +0.054, top \u2212 flat CI [-0.036, -0.017]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z1",
+   "kind": "bias",
+   "level": 0.3,
+   "severity": "mild",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.24 vs flat 0.10 (\u0394 CI [0.09, 0.19]), y_c ratio 1.002",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z4",
+   "kind": "bias",
+   "level": 0.3,
+   "severity": "mild",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.090, top +0.064, top \u2212 flat CI [-0.031, -0.021]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z1",
+   "kind": "bias",
+   "level": 1.0,
+   "severity": "severe",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.26 vs flat 0.10 (\u0394 CI [0.09, 0.23]), y_c ratio 1.009",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z4",
+   "kind": "bias",
+   "level": 1.0,
+   "severity": "severe",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.103, top +0.070, top \u2212 flat CI [-0.044, -0.024]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z1",
+   "kind": "drop",
+   "level": 0.5,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "top locked 9, OCI 0.25 vs flat 0.13 (\u0394 CI [0.08, 0.17]), y_c ratio 1.007",
+   "score": 0.9,
+   "age": 0.75
+  },
+  {
+   "contrast": "Z4",
+   "kind": "drop",
+   "level": 0.5,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.051, top +0.041, top \u2212 flat CI [-0.016, -0.002]",
+   "score": 1.0,
+   "age": 0.75
+  },
+  {
+   "contrast": "Z1",
+   "kind": "delay",
+   "level": 0.5,
+   "severity": "mild",
+   "pass": true,
+   "summary": "top locked 9, OCI 0.28 vs flat 0.13 (\u0394 CI [0.09, 0.20]), y_c ratio 1.010",
+   "score": 0.9,
+   "age": 0.75
+  },
+  {
+   "contrast": "Z4",
+   "kind": "delay",
+   "level": 0.5,
+   "severity": "mild",
+   "pass": false,
+   "summary": "others locked flat 10, top 10; contagion flat +0.049, top +0.042, top \u2212 flat CI [-0.015, +0.003]",
+   "score": 1.0,
+   "age": 0.75
+  },
+  {
+   "contrast": "Z1",
+   "kind": "delay",
+   "level": 2.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "top locked 2, OCI 0.31 vs flat 0.18 (\u0394 CI [0.09, 0.17]), y_c ratio 1.012",
+   "score": 0.2,
+   "age": 2.25
+  },
+  {
+   "contrast": "Z4",
+   "kind": "delay",
+   "level": 2.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "others locked flat 2, top 2; contagion flat -0.008, top +0.026, top \u2212 flat CI [+0.002, +0.077]",
+   "score": 0.2,
+   "age": 2.25
+  },
+  {
+   "contrast": "Z1",
+   "kind": "async",
+   "level": 1.0,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "top locked 4, OCI 0.37 vs flat 0.21 (\u0394 CI [0.11, 0.19]), y_c ratio 0.984",
+   "score": 0.4,
+   "age": 1.0
+  },
+  {
+   "contrast": "Z4",
+   "kind": "async",
+   "level": 1.0,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "others locked flat 10, top 7; contagion flat +0.033, top +0.036, top \u2212 flat CI [-0.006, +0.010]",
+   "score": 0.7,
+   "age": 1.0
+  },
+  {
+   "contrast": "G4c",
+   "kind": "sampled",
+   "level": 0.0,
+   "severity": "clean",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.075 [0.050, 0.100]",
+   "score": 1.0,
+   "age": 0.25
+  },
+  {
+   "contrast": "G4c",
+   "kind": "quantize",
+   "level": 8,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.075 [0.052, 0.100]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "G4c",
+   "kind": "noise",
+   "level": 0.3,
+   "severity": "mild",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.074 [0.050, 0.099]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "G4c",
+   "kind": "noise",
+   "level": 1.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.075 [0.051, 0.100]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "G4c",
+   "kind": "bias",
+   "level": 0.6,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.076 [0.051, 0.103]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "G4c",
+   "kind": "drop",
+   "level": 0.25,
+   "severity": "mild",
+   "pass": false,
+   "summary": "locked 10/10, OCI 0.073 [0.049, 0.098]",
+   "score": 1.0,
+   "age": 0.41666666666666663
+  },
+  {
+   "contrast": "G4c",
+   "kind": "drop",
+   "level": 0.75,
+   "severity": "severe",
+   "pass": true,
+   "summary": "locked 8/10, OCI 0.103 [0.071, 0.136]",
+   "score": 0.8,
+   "age": 1.75
+  },
+  {
+   "contrast": "G4c",
+   "kind": "delay",
+   "level": 1.0,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "locked 8/10, OCI 0.103 [0.069, 0.139]",
+   "score": 0.8,
+   "age": 1.25
+  },
+  {
+   "contrast": "G4c",
+   "kind": "async",
+   "level": 0.5,
+   "severity": "mild",
+   "pass": false,
+   "summary": "locked 9/10, OCI 0.094 [0.059, 0.131]",
+   "score": 0.9,
+   "age": 0.5
+  },
+  {
+   "contrast": "G4c",
+   "kind": "async",
+   "level": 2.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "locked 1/10, OCI 0.217 [0.161, 0.280]",
+   "score": 0.1,
+   "age": 2.0
+  },
+  {
+   "contrast": "X3",
+   "kind": "sampled",
+   "level": 0.0,
+   "severity": "clean",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": 0.25
+  },
+  {
+   "contrast": "X3",
+   "kind": "quantize",
+   "level": 8,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "X3",
+   "kind": "noise",
+   "level": 0.3,
+   "severity": "mild",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "X3",
+   "kind": "noise",
+   "level": 1.0,
+   "severity": "severe",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "X3",
+   "kind": "bias",
+   "level": 0.6,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "X3",
+   "kind": "drop",
+   "level": 0.25,
+   "severity": "mild",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": 0.41666666666666663
+  },
+  {
+   "contrast": "X3",
+   "kind": "drop",
+   "level": 0.75,
+   "severity": "severe",
+   "pass": false,
+   "summary": "H locked 3/10, VL locked 0/10",
+   "score": 0.3,
+   "age": 1.75
+  },
+  {
+   "contrast": "X3",
+   "kind": "delay",
+   "level": 1.0,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "H locked 4/10, VL locked 0/10",
+   "score": 0.4,
+   "age": 1.25
+  },
+  {
+   "contrast": "X3",
+   "kind": "async",
+   "level": 0.5,
+   "severity": "mild",
+   "pass": true,
+   "summary": "H locked 10/10, VL locked 0/10",
+   "score": 1.0,
+   "age": 0.5
+  },
+  {
+   "contrast": "X3",
+   "kind": "async",
+   "level": 2.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "H locked 0/10, VL locked 0/10",
+   "score": 0.0,
+   "age": 2.0
+  },
+  {
+   "contrast": "M1",
+   "kind": "sampled",
+   "level": 0.0,
+   "severity": "clean",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.23 rad vs frozen 0.60 rad",
+   "score": 0.99375,
+   "age": 0.25
+  },
+  {
+   "contrast": "M1",
+   "kind": "quantize",
+   "level": 8,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.23 rad vs frozen 0.62 rad",
+   "score": 0.99375,
+   "age": null
+  },
+  {
+   "contrast": "M1",
+   "kind": "noise",
+   "level": 0.3,
+   "severity": "mild",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.23 rad vs frozen 0.65 rad",
+   "score": 0.99375,
+   "age": null
+  },
+  {
+   "contrast": "M1",
+   "kind": "noise",
+   "level": 1.0,
+   "severity": "severe",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.22 rad vs frozen 0.61 rad",
+   "score": 0.98515625,
+   "age": null
+  },
+  {
+   "contrast": "M1",
+   "kind": "bias",
+   "level": 0.6,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.23 rad vs frozen 0.58 rad",
+   "score": 0.991796875,
+   "age": null
+  },
+  {
+   "contrast": "M1",
+   "kind": "drop",
+   "level": 0.25,
+   "severity": "mild",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.23 rad vs frozen 0.50 rad",
+   "score": 0.9953125,
+   "age": 0.41666666666666663
+  },
+  {
+   "contrast": "M1",
+   "kind": "drop",
+   "level": 0.75,
+   "severity": "severe",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.24 rad vs frozen 0.67 rad",
+   "score": 0.996875,
+   "age": 1.75
+  },
+  {
+   "contrast": "M1",
+   "kind": "delay",
+   "level": 1.0,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.21 rad vs frozen 0.54 rad",
+   "score": 0.999609375,
+   "age": 1.25
+  },
+  {
+   "contrast": "M1",
+   "kind": "async",
+   "level": 0.5,
+   "severity": "mild",
+   "pass": true,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 1.16 rad vs frozen 0.53 rad",
+   "score": 0.970703125,
+   "age": 0.5
+  },
+  {
+   "contrast": "M1",
+   "kind": "async",
+   "level": 2.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "largest rms held at locked \u2265 0.9: swinging 0.00 rad vs frozen 0.00 rad",
+   "score": 0.5265625,
+   "age": 2.0
+  },
+  {
+   "contrast": "Z1",
+   "kind": "sampled",
+   "level": 0.0,
+   "severity": "clean",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.24 vs flat 0.10 (\u0394 CI [0.09, 0.19]), y_c ratio 1.004",
+   "score": 1.0,
+   "age": 0.25
+  },
+  {
+   "contrast": "Z4",
+   "kind": "sampled",
+   "level": 0.0,
+   "severity": "clean",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.080, top +0.053, top \u2212 flat CI [-0.031, -0.021]",
+   "score": 1.0,
+   "age": 0.25
+  },
+  {
+   "contrast": "Z1",
+   "kind": "quantize",
+   "level": 8,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.24 vs flat 0.10 (\u0394 CI [0.09, 0.19]), y_c ratio 1.002",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z4",
+   "kind": "quantize",
+   "level": 8,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.079, top +0.055, top \u2212 flat CI [-0.033, -0.018]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z1",
+   "kind": "noise",
+   "level": 0.3,
+   "severity": "mild",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.23 vs flat 0.10 (\u0394 CI [0.08, 0.19]), y_c ratio 1.002",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z4",
+   "kind": "noise",
+   "level": 0.3,
+   "severity": "mild",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.081, top +0.054, top \u2212 flat CI [-0.033, -0.021]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z1",
+   "kind": "noise",
+   "level": 1.0,
+   "severity": "severe",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.21 vs flat 0.11 (\u0394 CI [0.06, 0.14]), y_c ratio 1.001",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z4",
+   "kind": "noise",
+   "level": 1.0,
+   "severity": "severe",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.082, top +0.051, top \u2212 flat CI [-0.043, -0.022]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z1",
+   "kind": "bias",
+   "level": 0.6,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.25 vs flat 0.10 (\u0394 CI [0.09, 0.23]), y_c ratio 1.001",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z4",
+   "kind": "bias",
+   "level": 0.6,
+   "severity": "moderate",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.090, top +0.068, top \u2212 flat CI [-0.030, -0.011]",
+   "score": 1.0,
+   "age": null
+  },
+  {
+   "contrast": "Z1",
+   "kind": "drop",
+   "level": 0.25,
+   "severity": "mild",
+   "pass": true,
+   "summary": "top locked 10, OCI 0.24 vs flat 0.11 (\u0394 CI [0.08, 0.19]), y_c ratio 1.001",
+   "score": 1.0,
+   "age": 0.41666666666666663
+  },
+  {
+   "contrast": "Z4",
+   "kind": "drop",
+   "level": 0.25,
+   "severity": "mild",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.066, top +0.046, top \u2212 flat CI [-0.027, -0.016]",
+   "score": 1.0,
+   "age": 0.41666666666666663
+  },
+  {
+   "contrast": "Z1",
+   "kind": "drop",
+   "level": 0.75,
+   "severity": "severe",
+   "pass": false,
+   "summary": "top locked 5, OCI 0.29 vs flat 0.18 (\u0394 CI [0.07, 0.15]), y_c ratio 1.032",
+   "score": 0.5,
+   "age": 1.75
+  },
+  {
+   "contrast": "Z4",
+   "kind": "drop",
+   "level": 0.75,
+   "severity": "severe",
+   "pass": false,
+   "summary": "others locked flat 8, top 6; contagion flat +0.023, top +0.023, top \u2212 flat CI [-0.013, +0.012]",
+   "score": 0.6,
+   "age": 1.75
+  },
+  {
+   "contrast": "Z1",
+   "kind": "delay",
+   "level": 1.0,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "top locked 6, OCI 0.29 vs flat 0.18 (\u0394 CI [0.07, 0.14]), y_c ratio 1.019",
+   "score": 0.6,
+   "age": 1.25
+  },
+  {
+   "contrast": "Z4",
+   "kind": "delay",
+   "level": 1.0,
+   "severity": "moderate",
+   "pass": false,
+   "summary": "others locked flat 9, top 8; contagion flat +0.017, top +0.027, top \u2212 flat CI [-0.005, +0.026]",
+   "score": 0.8,
+   "age": 1.25
+  },
+  {
+   "contrast": "Z1",
+   "kind": "async",
+   "level": 0.5,
+   "severity": "mild",
+   "pass": true,
+   "summary": "top locked 9, OCI 0.28 vs flat 0.14 (\u0394 CI [0.09, 0.20]), y_c ratio 0.995",
+   "score": 0.9,
+   "age": 0.5
+  },
+  {
+   "contrast": "Z4",
+   "kind": "async",
+   "level": 0.5,
+   "severity": "mild",
+   "pass": true,
+   "summary": "others locked flat 10, top 10; contagion flat +0.049, top +0.040, top \u2212 flat CI [-0.015, -0.005]",
+   "score": 1.0,
+   "age": 0.5
+  },
+  {
+   "contrast": "Z1",
+   "kind": "async",
+   "level": 2.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "top locked 0, OCI 0.39 vs flat 0.24 (\u0394 CI [0.10, 0.20]), y_c ratio 0.971",
+   "score": 0.0,
+   "age": 2.0
+  },
+  {
+   "contrast": "Z4",
+   "kind": "async",
+   "level": 2.0,
+   "severity": "severe",
+   "pass": false,
+   "summary": "others locked flat 1, top 1; contagion flat +0.016, top +0.018, top \u2212 flat CI [-0.009, +0.013]",
+   "score": 0.1,
+   "age": 2.0
+  }
+ ]
+}

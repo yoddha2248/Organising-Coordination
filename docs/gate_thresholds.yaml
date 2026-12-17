@@ -1,0 +1,10 @@
+# Gate thresholds (D4), approved by Ajay 2026-10-30 and sealed as S1 (D6).
+#   recipe: sha256-concat over the bytes of this file. Any edit breaks the seal; changes need a new decision and seal.
+G0a: {energy_drift_max: 1.0e-3, dt_halving_r_tolerance: 0.01}
+G0b: {distribution: lorentzian, N: 1024, Kc_relative_tolerance: 0.10}
+G1:  {N_range: [16, 256], ci: 0.95, slope_ci_excludes: 0.0, surrogate: random_phase}
+G2:  {min_spread_values: 5, monotonic: increasing}
+G3:  {ratio_ci_excludes: 1.0, match: [mean_competence, compute]}
+G4:  {hhi_max: 0.25, compare: [star, all_to_all], match: edge_count}
+G5:  {as: G1, baselines: [single_agent, no_communication]}
+G6:  {spearman_min: 0.6, control: shuffled_pairing}

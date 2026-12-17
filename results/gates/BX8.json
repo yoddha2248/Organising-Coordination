@@ -1,0 +1,13 @@
+{
+ "gate": "BX8",
+ "pass": true,
+ "checks": {
+  "S23_verifies": true,
+  "no_tier_b_results": true,
+  "seal_committed": true
+ },
+ "tier_b_result_dirs": [],
+ "S23_commit": "1bf3b4e",
+ "commit": "34e4684",
+ "summary": "prediction table S23 verifies: True; sealed in commit 1bf3b4e; Tier B study results present: none"
+}

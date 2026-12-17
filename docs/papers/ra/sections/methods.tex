@@ -1,0 +1,39 @@
+\section{Models and methods}\label{sec:methods}
+
+\paragraph{Agents.} We use two kinds of minimal agent. \emph{Continuous agents} keep a phase $\theta_i$ that advances at a natural pace $\omega_i$ and adjust it towards what they see of the others,
+\begin{equation}
+\ddot\theta_i = -\beta\dot\theta_i + \omega_i + \sum_j W_{ij}\sin(\theta_j-\theta_i),
+\label{eq:agents}
+\end{equation}
+with damping $\beta=1$ (second order, so a team can carry momentum and show hysteresis) and integration step $0.01$ time units (tu). Natural paces are drawn from a Lorentzian of half-width $\sigma$ around a team tempo; $\sigma$ is our measure of jaggedness, and copies are the limit $\sigma\to 0$. On an all-to-all graph $W_{ij}=K/N$, so the coupling $K$ is a dial for how strongly agents listen. This is the Kuramoto model of synchronisation with inertia \citep{kuramoto1975self,strogatz2000kuramoto,acebron2005kuramoto}; on other graphs we use its network form \citep{arenas2008sync,dorfler2014survey}. These agents are derived from a minimal mosaic-intelligence prototype (Hagan, in preparation); every result below uses only the generic form (\ref{eq:agents}) and the coordinators defined next.
+
+\emph{Discrete workers} model teams that act in steps. Each repeats a cycle of $L$ steps (claim, work, hand off); in each round worker $i$ reads its view of the team, forms a pull $u=K\,\mathrm{Im}(\mathrm{view}\,e^{-i\theta_i})$ with $\theta_i=2\pi k_i/L$, and advances one step with probability $\mathrm{clip}(p_i+u,0,1)$, where $p_i$ is its own speed. Workers behind the team hurry and workers ahead wait; coupling is a message turned into a discrete action, not a force. A completed cycle hands a unit to the next worker, which succeeds if that worker is ready; output is successful handoffs per worker per round.
+
+\paragraph{Coordination, output and the threshold.} Coherence is the order parameter $r=|\langle e^{i\theta}\rangle|$. Team output is $Y=N^2\langle r^2\rangle$ over a measurement window, so output per member is $y=N\langle r^2\rangle$: incoherent members add in quadrature ($y\approx 1$), coherent members add linearly ($y\propto N$). The coordination exponent $\alpha$ is the least-squares slope of $\log y$ against $\log N$ over $N\in\{16,32,64,128,256\}$, with a 95\% bootstrap interval from resampling seeds within each $N$. It maps onto the essay's coordination capability as $\alpha=\bar y^*-1$: $\alpha>0$ is convex returns to team size, the supercooperative regime. The threshold $K_c$ is the coupling at which $\alpha$ crosses $0.5$.
+
+\paragraph{Firms and coordinators.} For organisations we split agents into $m$ firms whose tempos differ by $\Delta$ and give a share $\lambda$ of the total coupling to coordination across firms. A \emph{coordinator} is a phase $c$ with a rate memory $w$, felt by every agent as a torque $w_h\sin(c-\theta_i)$ and driven by an error $s$ on what it senses of the team:
+\begin{equation}
+c' = \omega_c + w + K_P\,s, \qquad w' = K_I\,s - \ell\,w .
+\label{eq:centre}
+\end{equation}
+This one family contains the passive hub (summed torque sensing, $K_P=0$, $K_I=1/M$, $\ell=\beta_c/M$), the \emph{rhythm-tracking coordinator} (it observes the team centroid every 0.5 tu, $K_I>0$, $\ell=0$) and the phase-only coordinator ($K_I=0$). A \emph{body-and-reflection coordinator} adds a body of mass $M$ pulled by the agents and by an anchor that the rhythm-tracking rule moves. Coordinators nest: firm coordinators can be linked to a top coordinator or to each other as peers, with the same total weight. In a \emph{mosaic of held preferences} each member holds its difference relative to the centre in a two-well potential, so it has a preferred side it can still leave; in the frozen mosaic it is held at a fixed detuning.
+
+Raw output $y$ counts a firm that holds a steady offset from the others as if it were uncoordinated. \emph{Coordinated output} $y_c$ removes the best fixed offset of each firm before computing $N\langle r^2\rangle$, so firms locked at distinct offsets count as coordinated; the \emph{offset index} $\mathrm{OCI}=1-y/y_c$ is the share of coordinated output that raw coherence misses because firms keep their own offsets, our measure of identity. A run is \emph{locked} when the firms' mean frequencies agree within a tolerance and every pair of firms keeps a minimum phase-locking value. Concentration is the Herfindahl index (HHI) of synchronised cluster sizes.
+
+\paragraph{Imperfect channels.} Each agent sees the team, or its coordinator, through a channel. \emph{Errors of value} round reports to a few levels, add noise, or bias a quarter of reports. \emph{Errors of time} refresh views only every few rounds, drop or delay reports, or let each agent's copy of the coordinator's phase go stale on its own random schedule (\emph{uneven}); in the \emph{shared} variant the whole team refreshes together, with the same mean age. When news is missing an agent either acts on its last view (\emph{hold}) or feels no pull (\emph{zero}).
+
+\paragraph{Pre-registration and statistics.} Every claim in Sections 3--7 was tested against criteria sealed before its data: a protocol and parameter file whose SHA-256 digest was recorded in the project log before the run ($\nprotN$ protocols under seals S9--S29, beside S23, which seals the predictions of Section~\ref{sec:predictions}, and S1, which fixed the base gate thresholds; Appendix~\ref{app:seals}). Each protocol fixes its seeds (Appendix~\ref{app:params}); where a protocol records the seeds of its pilot, they lie outside that range, and the seed ranges shared between studies are listed in Appendix~\ref{app:stats}. Every test ran from a script that refuses to run if its seal is broken \citep[on pre-registration, see][]{nosek2018prereg}. Intervals are 95\% bootstrap percentiles over seeds. Scouting runs used seeds never reused afterwards; where a scouting run changed a criterion before sealing, the change and its reason are stated in the protocol. Gates that failed are reported in the section of the claim they bear on and collected in Table~\ref{tab:failures}. Table~\ref{tab:terms} translates between the essay's terms and ours.
+
+\begin{table}[t]\centering\small
+\caption{Their terms and ours.}\label{tab:terms}
+\begin{tabular}{@{}ll@{}}\toprule
+\emph{The Economics of Intelligence} & This paper \\\midrule
+coordination capability $\bar y^*$ & $1+\alpha$, from output per member against team size \\
+supercooperative threshold ($\bar y^*>1$) & coupling $K_c$ at the jump in $\alpha$ (where it crosses 0.5) \\
+jaggedness; copies vs mosaic & spread of natural paces $\sigma$; $\sigma\to0$ vs $\sigma>0$ \\
+Coasean ceiling, preferred firm size & bounded phase under a per-link cost; best team size \\
+coordinator (raises average $\bar y^*$) & coordinator with pace, memory and gains, eq.~(\ref{eq:centre}) \\
+concentration into one firm & concentration of members into one block (HHI) \\
+lossy handoffs & errors of value \\
+(not modelled) & errors of time: age and unevenness of information \\\bottomrule
+\end{tabular}\end{table}

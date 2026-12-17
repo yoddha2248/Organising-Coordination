@@ -1,0 +1,18 @@
+{
+ "figure": 11,
+ "title": "Freshness beats precision, down to a floor",
+ "caption": "Holding score against report interval at a fixed budget of bits (BF5; 20 seeds per arm). Frequent coarse reports beat rare precise ones in all three rules at 4 bits per time unit and two of three at 2 (BF5b). The exception marks a floor: at 2 levels per cycle the hub holds in only 0.15 of runs (BF5a failed on this row).",
+ "numbers": {
+  "x3_b2_first": {
+   "value": 0.15,
+   "source": "results/gates/BF5a.json",
+   "path": [
+    "rows",
+    4,
+    "scores",
+    0
+   ],
+   "fmt": "{:.2f}"
+  }
+ }
+}

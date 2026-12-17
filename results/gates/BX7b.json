@@ -1,0 +1,141 @@
+{
+ "gate": "BX7b",
+ "pass": true,
+ "rows": [
+  {
+   "step": 0.2,
+   "K": 0.3,
+   "success_pace": 0.7887692616708466,
+   "diff_vs_reactive_KP0.05": {
+    "mean": 0.10665608011394583,
+    "ci": [
+     0.1012133178030107,
+     0.11195254291970662
+    ]
+   },
+   "diff_vs_reactive_KP0.2": {
+    "mean": 0.042957151044781955,
+    "ci": [
+     0.04051806722704957,
+     0.04516371759093178
+    ]
+   },
+   "pace": 0.6945706666666666,
+   "pace_board": 0.6952613333333333,
+   "reactive_pace": {
+    "reactive_KP0.05": 0.5747773333333333,
+    "reactive_KP0.2": 0.6255786666666667
+   },
+   "leak_success": [
+    0.7887692616708466,
+    0.7464316388861132,
+    0.7117303666080885
+   ],
+   "ok_i": true,
+   "ok_ii": true,
+   "ok_iii": true
+  },
+  {
+   "step": 0.2,
+   "K": 0.5,
+   "success_pace": 0.9324078620201338,
+   "diff_vs_reactive_KP0.05": {
+    "mean": 0.04075579137086083,
+    "ci": [
+     0.036615504910123095,
+     0.04492497345011894
+    ]
+   },
+   "diff_vs_reactive_KP0.2": {
+    "mean": 0.020580392836965333,
+    "ci": [
+     0.017407280239184433,
+     0.02373149703927735
+    ]
+   },
+   "pace": 0.6966693333333333,
+   "pace_board": 0.6961986666666666,
+   "reactive_pace": {
+    "reactive_KP0.05": 0.542204,
+    "reactive_KP0.2": 0.5985933333333334
+   },
+   "leak_success": [
+    0.9324078620201338,
+    0.9120628859202947,
+    0.8989736358812263
+   ],
+   "ok_i": true,
+   "ok_ii": true,
+   "ok_iii": true
+  },
+  {
+   "step": 0.3,
+   "K": 0.3,
+   "success_pace": 0.8337931171056803,
+   "diff_vs_reactive_KP0.05": {
+    "mean": 0.2730658945847842,
+    "ci": [
+     0.2623848067455391,
+     0.2834611219336105
+    ]
+   },
+   "diff_vs_reactive_KP0.2": {
+    "mean": 0.10360099908427335,
+    "ci": [
+     0.09808880680092222,
+     0.10916899983896013
+    ]
+   },
+   "pace": 0.7929200000000001,
+   "pace_board": 0.79334,
+   "reactive_pace": {
+    "reactive_KP0.05": 0.635676,
+    "reactive_KP0.2": 0.687976
+   },
+   "leak_success": [
+    0.8337931171056803,
+    0.734616741369024,
+    0.6312186092306423
+   ],
+   "ok_i": true,
+   "ok_ii": true,
+   "ok_iii": true
+  },
+  {
+   "step": 0.3,
+   "K": 0.5,
+   "success_pace": 0.9555809701237638,
+   "diff_vs_reactive_KP0.05": {
+    "mean": 0.08788622437690863,
+    "ci": [
+     0.08124418362031416,
+     0.09409694590604745
+    ]
+   },
+   "diff_vs_reactive_KP0.2": {
+    "mean": 0.034859579125503554,
+    "ci": [
+     0.03183260966608263,
+     0.03763384925270104
+    ]
+   },
+   "pace": 0.7919986666666667,
+   "pace_board": 0.792808,
+   "reactive_pace": {
+    "reactive_KP0.05": 0.5644586666666666,
+    "reactive_KP0.2": 0.647676
+   },
+   "leak_success": [
+    0.9555809701237638,
+    0.920344592487682,
+    0.8893598866020224
+   ],
+   "ok_i": true,
+   "ok_ii": true,
+   "ok_iii": true
+  }
+ ],
+ "commit": "e9499f3",
+ "protocol": "docs/studies/bridge/PREREG_BX4.md (S20)",
+ "summary": "step 0.2 K 0.3: pace-tracker 0.789 (min CI lo vs reactive 0.041), pace 0.695 vs board 0.695, leak 0.789, 0.746, 0.712; step 0.2 K 0.5: pace-tracker 0.932 (min CI lo vs reactive 0.017), pace 0.697 vs board 0.696, leak 0.932, 0.912, 0.899; step 0.3 K 0.3: pace-tracker 0.834 (min CI lo vs reactive 0.098), pace 0.793 vs board 0.793, leak 0.834, 0.735, 0.631; step 0.3 K 0.5: pace-tracker 0.956 (min CI lo vs reactive 0.032), pace 0.792 vs board 0.793, leak 0.956, 0.920, 0.889"
+}

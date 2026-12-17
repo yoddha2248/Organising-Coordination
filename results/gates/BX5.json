@@ -1,0 +1,20 @@
+{
+ "gate": "BX5",
+ "pass": true,
+ "frac": 1.0,
+ "n": 1080,
+ "by_arm": {
+  "centroid": 1.0,
+  "two_part": 1.0,
+  "gamma1": 1.0,
+  "gamma2": 1.0,
+  "gamma4": 1.0,
+  "beta0.25": 1.0,
+  "beta0": 1.0,
+  "tempo0.5": 1.0,
+  "tempo2": 1.0
+ },
+ "commit": "aa2b819",
+ "protocol": "docs/studies/bridge/PREREG_BX2.md (S26)",
+ "summary": "returned to a two-place structure within 200 tu in 1080 of 1080 seeds (1.000; bar 0.9); by arm: centroid 1.00, two_part 1.00, gamma1 1.00, gamma2 1.00, gamma4 1.00, beta0.25 1.00, beta0 1.00, tempo0.5 1.00, tempo2 1.00"
+}
